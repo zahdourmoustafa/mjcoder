@@ -7,10 +7,10 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/@moustafa/mj-core"><img src="https://img.shields.io/npm/v/@moustafa/mj-core?style=for-the-badge&color=blue" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/@moustafa/mj-core"><img src="https://img.shields.io/npm/dm/@moustafa/mj-core?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
-  <a href="https://github.com/moustafa/mj-framework/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
+  <a href="https://github.com/zahdourmoustafa/mjcoder/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
 </p>
 
-mj-core is the shared base under [MJ Coder](https://github.com/moustafa/mj-framework)'s desktop app and CLI. It knows every supported model (context window, image and video support, thinking levels), signs users in to their AI subscriptions, keeps those credentials fresh, and finds models running on the user's machine.
+mj-core is the shared base under [MJ Coder](https://github.com/zahdourmoustafa/mjcoder)'s desktop app and CLI. It knows every supported model (context window, image and video support, thinking levels), signs users in to their AI subscriptions, keeps those credentials fresh, and finds models running on the user's machine.
 
 It has no UI and no agent loop. Its only framework dependency is [`@moustafa/mj-ai`](https://www.npmjs.com/package/@moustafa/mj-ai).
 
@@ -77,8 +77,8 @@ Voice transcription uses two optional dependencies (`@huggingface/transformers`,
 | **@moustafa/mj-core**                                                   | Model list, sign-in and stored credentials, local model discovery (this package) |
 | [@moustafa/mjcoder](https://www.npmjs.com/package/@moustafa/mjcoder)   | The MJ Coder coding agent: CLI, tools and sessions                               |
 
-Source, issues and the desktop app: [github.com/moustafa/mj-framework](https://github.com/moustafa/mj-framework).
+Source, issues and the desktop app: [github.com/zahdourmoustafa/mjcoder](https://github.com/zahdourmoustafa/mjcoder).
 
 ## License
 
-[AGPL-3.0-only](https://github.com/moustafa/mj-framework/blob/main/LICENSE). You can build on it; if you distribute your changes or run them as a network service, share their source under the same license.
+[AGPL-3.0-only](https://github.com/zahdourmoustafa/mjcoder/blob/main/LICENSE). You can build on it; if you distribute your changes or run them as a network service, share their source under the same license.

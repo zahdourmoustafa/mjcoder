@@ -3,7 +3,7 @@
 The Tauri 2 desktop app. React 19 + Vite webview over the full MJ Coder agent. This is the
 thing we ship. The CLI is the same engine without the face.
 
-**Download it:** [latest release](https://github.com/moustafa/mj-framework/releases/latest)
+**Download it:** [latest release](https://github.com/zahdourmoustafa/mjcoder/releases/latest)
 (macOS Apple Silicon `.dmg`, Windows `.exe`). Feature tour is in the
 [root README](../README.md).
 

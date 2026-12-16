@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/moustafa/mj-framework/main/mj-app/icon-source.png" alt="MJ Coder icon" width="96">
+  <img src="https://raw.githubusercontent.com/zahdourmoustafa/mjcoder/main/mj-app/icon-source.png" alt="MJ Coder icon" width="96">
 </p>
 
 <h1 align="center">MJ Coder CLI</h1>
@@ -11,19 +11,19 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/@moustafa/mjcoder"><img src="https://img.shields.io/npm/v/@moustafa/mjcoder?style=for-the-badge&color=blue" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/@moustafa/mjcoder"><img src="https://img.shields.io/npm/dm/@moustafa/mjcoder?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
-  <a href="https://github.com/moustafa/mj-framework"><img src="https://img.shields.io/github/stars/moustafa/mj-framework?style=for-the-badge&label=Stars&color=yellow" alt="GitHub stars"></a>
-  <a href="https://github.com/moustafa/mj-framework/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
+  <a href="https://github.com/zahdourmoustafa/mjcoder"><img src="https://img.shields.io/github/stars/zahdourmoustafa/mjcoder?style=for-the-badge&label=Stars&color=yellow" alt="GitHub stars"></a>
+  <a href="https://github.com/zahdourmoustafa/mjcoder/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
 </p>
 
-`mjcoder` is the command-line version of [MJ Coder](https://github.com/moustafa/mj-framework). It reads your code, edits files, runs commands and checks its own work, with your Claude, ChatGPT or Kimi Code plan, an API key or a model on your own machine.
+`mjcoder` is the command-line version of [MJ Coder](https://github.com/zahdourmoustafa/mjcoder). It reads your code, edits files, runs commands and checks its own work, with your Claude, ChatGPT or Kimi Code plan, an API key or a model on your own machine.
 
-> **MJ Coder is now an app first.** All new features and design work go into the [MJ Coder desktop app](https://github.com/moustafa/mj-framework/releases/latest) for macOS, Windows and Linux. It runs the same engine as this CLI and adds MJ Goals, Chat, MJ Motion and one-click project checks.
+> **MJ Coder is now an app first.** All new features and design work go into the [MJ Coder desktop app](https://github.com/zahdourmoustafa/mjcoder/releases/latest) for macOS, Windows and Linux. It runs the same engine as this CLI and adds MJ Goals, Chat, MJ Motion and one-click project checks.
 >
-> The CLI still works and gets every engine update (providers, models, tools, fixes), but the terminal interface itself isn't being actively developed. Keeping the focus on one interface is what keeps MJ Coder manageable. For the best experience, [download the app](https://github.com/moustafa/mj-framework/releases/latest).
+> The CLI still works and gets every engine update (providers, models, tools, fixes), but the terminal interface itself isn't being actively developed. Keeping the focus on one interface is what keeps MJ Coder manageable. For the best experience, [download the app](https://github.com/zahdourmoustafa/mjcoder/releases/latest).
 
 ## Why MJ Coder
 
-- **More work per plan.** In a race of 20 coding agents on the same model, MJ Coder was the fastest and used the least. Claude Code used 169% more for the same work. [See the results.](https://github.com/moustafa/mj-framework#why-mj-coder)
+- **More work per plan.** In a race of 20 coding agents on the same model, MJ Coder was the fastest and used the least. Claude Code used 169% more for the same work. [See the results.](https://github.com/zahdourmoustafa/mjcoder#why-mj-coder)
 - **A small prompt.** Every request carries the system prompt and tool list. MJ Coder keeps both short, and loads rarely used tools only when the agent asks for them.
 - **No MCP pile-up.** None are installed by default. Checking against real-world code is a built-in tool (`steroids`) that costs nothing until it's used.
 - **Your subscriptions.** Switch provider or model mid-conversation without losing anything.
@@ -151,10 +151,8 @@ The engine behind the CLI and the desktop app is exported too: `AgentSession`, t
 
 ## Community
 
-- [Skool community](https://skool.com/moustafa): get help and share what you build
-- [YouTube @moustafa](https://youtube.com/@moustafa): tutorials and demos
-- [GitHub](https://github.com/moustafa/mj-framework): source, issues and the desktop app. If MJ Coder saves you time, ⭐ star it so more people find it.
+- [GitHub](https://github.com/zahdourmoustafa/mjcoder): source, issues and the desktop app. If MJ Coder saves you time, ⭐ star it so more people find it.
 
 ## License
 
-[AGPL-3.0-only](https://github.com/moustafa/mj-framework/blob/main/LICENSE). You can build on it; if you distribute your changes or run them as a network service, share their source under the same license.
+[AGPL-3.0-only](https://github.com/zahdourmoustafa/mjcoder/blob/main/LICENSE). You can build on it; if you distribute your changes or run them as a network service, share their source under the same license.

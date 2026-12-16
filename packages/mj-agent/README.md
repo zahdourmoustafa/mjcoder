@@ -7,12 +7,12 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/@moustafa/mj-agent"><img src="https://img.shields.io/npm/v/@moustafa/mj-agent?style=for-the-badge&color=blue" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/@moustafa/mj-agent"><img src="https://img.shields.io/npm/dm/@moustafa/mj-agent?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
-  <a href="https://github.com/moustafa/mj-framework/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
+  <a href="https://github.com/zahdourmoustafa/mjcoder/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
 </p>
 
 mj-agent calls the model, runs the tools it asks for, sends the results back, and repeats until the model stops. It handles retries, cancellation, steering mid-run, and context that grows too long. It works with every provider in [`@moustafa/mj-ai`](https://www.npmjs.com/package/@moustafa/mj-ai).
 
-It's the loop that runs [MJ Coder](https://github.com/moustafa/mj-framework), a desktop coding agent.
+It's the loop that runs [MJ Coder](https://github.com/zahdourmoustafa/mjcoder), a desktop coding agent.
 
 ## Install
 
@@ -135,8 +135,8 @@ The full list is the `AgentOptions` type.
 | [@moustafa/mj-core](https://www.npmjs.com/package/@moustafa/mj-core) | Model list, sign-in and stored credentials, local model discovery |
 | [@moustafa/mjcoder](https://www.npmjs.com/package/@moustafa/mjcoder) | The MJ Coder coding agent: CLI, tools and sessions                |
 
-Source, issues and the desktop app: [github.com/moustafa/mj-framework](https://github.com/moustafa/mj-framework).
+Source, issues and the desktop app: [github.com/zahdourmoustafa/mjcoder](https://github.com/zahdourmoustafa/mjcoder).
 
 ## License
 
-[AGPL-3.0-only](https://github.com/moustafa/mj-framework/blob/main/LICENSE). You can build on it; if you distribute your changes or run them as a network service, share their source under the same license.
+[AGPL-3.0-only](https://github.com/zahdourmoustafa/mjcoder/blob/main/LICENSE). You can build on it; if you distribute your changes or run them as a network service, share their source under the same license.

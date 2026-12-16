@@ -22,12 +22,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/moustafa/mj-framework.git",
+    "url": "git+https://github.com/zahdourmoustafa/mjcoder.git",
     "directory": "packages/mj-ai"
   },
-  "homepage": "https://github.com/moustafa/mj-framework/tree/main/packages/mj-ai#readme",
+  "homepage": "https://github.com/zahdourmoustafa/mjcoder/tree/main/packages/mj-ai#readme",
   "bugs": {
-    "url": "https://github.com/moustafa/mj-framework/issues"
+    "url": "https://github.com/zahdourmoustafa/mjcoder/issues"
   },
   "exports": {
     ".": {

@@ -20,12 +20,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/moustafa/mj-framework.git",
+    "url": "git+https://github.com/zahdourmoustafa/mjcoder.git",
     "directory": "packages/mjcoder"
   },
-  "homepage": "https://github.com/moustafa/mj-framework/tree/main/packages/mjcoder#readme",
+  "homepage": "https://github.com/zahdourmoustafa/mjcoder/tree/main/packages/mjcoder#readme",
   "bugs": {
-    "url": "https://github.com/moustafa/mj-framework/issues"
+    "url": "https://github.com/zahdourmoustafa/mjcoder/issues"
   },
   "bin": {
     "mjcoder": "./dist/cli.js"

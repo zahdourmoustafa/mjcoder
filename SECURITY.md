@@ -6,12 +6,12 @@ MJ Coder stores provider API keys and OAuth tokens on your machine (`~/.mj/auth.
 
 Only the latest release gets security fixes:
 
-- the desktop app: [latest GitHub release](https://github.com/moustafa/mj-framework/releases/latest)
+- the desktop app: [latest GitHub release](https://github.com/zahdourmoustafa/mjcoder/releases/latest)
 - the npm packages (`@moustafa/mj-ai`, `mj-agent`, `mj-core`, `mjcoder`): latest published version
 
 ## Reporting a vulnerability
 
-Please **do not open a public issue**. Report privately through [GitHub security advisories](https://github.com/moustafa/mj-framework/security/advisories/new).
+Please **do not open a public issue**. Report privately through [GitHub security advisories](https://github.com/zahdourmoustafa/mjcoder/security/advisories/new).
 
 Include:
 

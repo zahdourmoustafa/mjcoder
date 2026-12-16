@@ -111,10 +111,9 @@ Quit and relaunch:
 
 ## Reporting a bug
 
-- File bugs at github.com/moustafa/mj-framework using the Bug report form. It asks what happened, steps to reproduce, where it happened (choose Desktop app), the app version, the operating system, the provider and model, and logs.
+- File bugs at github.com/zahdourmoustafa/mjcoder using the Bug report form. It asks what happened, steps to reproduce, where it happened (choose Desktop app), the app version, the operating system, the provider and model, and logs.
 - Attach the relevant part of `~/.mj/mj-app-sidecar.log` with secrets removed. Never attach the credential files.
 - Report security problems privately through GitHub security advisories, not as a public issue.
-- For questions and help, use the Skool community (skool.com/moustafa).
 
 ## Resetting
 
@@ -160,7 +159,7 @@ Q: What does the error **Details** button show?
 A: The provider's original message, the provider name, the HTTP status, the request ID and when it happened. Include these in a bug report.
 
 Q: How do I report a bug?
-A: Use the Bug report form at github.com/moustafa/mj-framework, choose Desktop app, and attach the relevant part of `~/.mj/mj-app-sidecar.log` with secrets removed.
+A: Use the Bug report form at github.com/zahdourmoustafa/mjcoder, choose Desktop app, and attach the relevant part of `~/.mj/mj-app-sidecar.log` with secrets removed.
 
 Q: Which files must I never share?
 A: `~/.mj/auth.json`, `~/.mj/mcp-auth.json`, `~/.mj/telegram.json`, the files under `~/.mj/claude-code` and the OpenAI identity files.

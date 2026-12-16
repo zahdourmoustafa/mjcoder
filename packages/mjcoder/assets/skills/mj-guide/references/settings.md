@@ -109,7 +109,6 @@ Steroids lets your agent read current code from real repositories on your comput
 
 ## About
 
-- Who makes MJ Coder: Moustafa, with **Learn with Ken on Skool** and **Watch on YouTube** links.
 - **Desktop app releases**: a calendar with one square per day since the first release. Brighter squares mean more releases that day. Point at a day to see what changed. The day your installed version shipped is marked **Your version**.
 - **Read every release** opens the full list of release notes.
 - The license notice and a **Source code** link.

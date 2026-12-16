@@ -102,7 +102,6 @@
 
 - **Settings** › **About** has:
   - a short intro from Ken, who builds MJ Coder, in a speech box you step through with **Next** (or **Show all**, then **Start over**)
-  - links: **Learn with Ken on Skool** and **Watch on YouTube**
   - a calendar of desktop releases, one square per day, shaded from **Less** to **More**; point at or select a day to see what shipped, with **Your version** marked
   - the licence line (GNU AGPL-3.0, no warranty) with a **Source code** link
 
