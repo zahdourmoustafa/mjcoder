@@ -1,6 +1,6 @@
 import path from "node:path";
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { resolvePath, rejectSymlink } from "./path-utils.js";
 import {
   fuzzyFindText,

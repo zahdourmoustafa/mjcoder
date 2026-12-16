@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import type { UiRegistry } from "../core/ui-registry.js";
 import { planAdoption, preflightAdoption } from "../core/ui-adoption.js";
 import type { createWriteTool } from "./write.js";

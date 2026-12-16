@@ -1,6 +1,6 @@
 import React from "react";
 import { Box } from "ink";
-import type { ThinkingLevel } from "@moustafa/mj-ai";
+import type { ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import type { ActivityPhase, RetryInfo } from "../hooks/useAgentLoop.js";
 import type { useTheme } from "../theme/theme.js";
 import { ChatInputFooterStack } from "./ChatLayout.js";

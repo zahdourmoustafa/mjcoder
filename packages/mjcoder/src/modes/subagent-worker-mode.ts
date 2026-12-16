@@ -1,6 +1,6 @@
 import path from "node:path";
 import { createInterface } from "node:readline";
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import { AgentSession } from "../core/agent-session.js";
 import { parentCheckoutSharers } from "../core/shared-checkout-guard.js";
 import { log } from "../core/logger.js";

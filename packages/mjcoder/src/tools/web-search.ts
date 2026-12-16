@@ -1,6 +1,6 @@
 import { parseHTML } from "linkedom";
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { log } from "../core/logger.js";
 import { checkUrlPolicy, withNetworkPolicy, type GetNetworkPolicy } from "../core/network-guard.js";
 import type { SideWebSearch } from "./side-web-search.js";

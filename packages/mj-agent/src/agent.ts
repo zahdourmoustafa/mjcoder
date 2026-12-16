@@ -1,4 +1,4 @@
-import { EventStream, type Message } from "@moustafa/mj-ai";
+import { EventStream, type Message } from "@zahdourmoustafa/mj-ai";
 import { agentLoop } from "./agent-loop.js";
 import type { AgentEvent, AgentOptions, AgentResult } from "./types.js";
 

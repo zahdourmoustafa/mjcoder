@@ -1,4 +1,4 @@
-import { MJ_CODER_USER_AGENT } from "@moustafa/mj-ai";
+import { MJ_CODER_USER_AGENT } from "@zahdourmoustafa/mj-ai";
 import { KIMI_CODE_DEFAULT_BASE_URL } from "./kimi-region.js";
 import type { OAuthCredentials } from "./oauth/types.js";
 

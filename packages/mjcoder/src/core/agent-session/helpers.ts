@@ -1,4 +1,4 @@
-import type { Message, Provider } from "@moustafa/mj-ai";
+import type { Message, Provider } from "@zahdourmoustafa/mj-ai";
 import { getContextWindow, getToolResultCharLimit } from "../model-registry.js";
 import os from "node:os";
 import path from "node:path";

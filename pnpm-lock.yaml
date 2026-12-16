@@ -168,7 +168,7 @@ importers:
 
   packages/mj-agent:
     dependencies:
-      '@moustafa/mj-ai':
+      '@zahdourmoustafa/mj-ai':
         specifier: workspace:*
         version: link:../mj-ai
       zod:
@@ -209,7 +209,7 @@ importers:
 
   packages/mj-core:
     dependencies:
-      '@moustafa/mj-ai':
+      '@zahdourmoustafa/mj-ai':
         specifier: workspace:*
         version: link:../mj-ai
     devDependencies:
@@ -241,13 +241,13 @@ importers:
       '@kenkaiiii/agent-home-sdk':
         specifier: ^0.3.8
         version: 0.3.8
-      '@moustafa/mj-agent':
+      '@zahdourmoustafa/mj-agent':
         specifier: workspace:*
         version: link:../mj-agent
-      '@moustafa/mj-ai':
+      '@zahdourmoustafa/mj-ai':
         specifier: workspace:*
         version: link:../mj-ai
-      '@moustafa/mj-core':
+      '@zahdourmoustafa/mj-core':
         specifier: workspace:*
         version: link:../mj-core
       '@modelcontextprotocol/client':

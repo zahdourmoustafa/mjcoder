@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach, afterEach } from "vitest";
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
-import type { ToolCall, ToolResult } from "@moustafa/mj-ai";
+import type { ToolCall, ToolResult } from "@zahdourmoustafa/mj-ai";
 import { catTargets, rangeTargets, recordBashReads } from "./bash-read-evidence.js";
 import { localOperations } from "./operations.js";
 import type { ReadTracker } from "./read-tracker.js";

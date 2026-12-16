@@ -1,10 +1,10 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import type * as MjCore from "@moustafa/mj-core";
+import type * as MjCore from "@zahdourmoustafa/mj-core";
 import type { AuthStorage } from "../core/auth-storage.js";
 import { createUsageService } from "./usage.js";
 
 const core = vi.hoisted(() => ({ readClaudeCodeUsage: vi.fn(), fetchSubscriptionUsage: vi.fn() }));
-vi.mock("@moustafa/mj-core", async (importOriginal) => ({
+vi.mock("@zahdourmoustafa/mj-core", async (importOriginal) => ({
   ...(await importOriginal<typeof MjCore>()),
   readClaudeCodeUsage: core.readClaudeCodeUsage,
   fetchSubscriptionUsage: core.fetchSubscriptionUsage,

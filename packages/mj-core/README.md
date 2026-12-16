@@ -1,23 +1,23 @@
-<h1 align="center">@moustafa/mj-core</h1>
+<h1 align="center">@zahdourmoustafa/mj-core</h1>
 
 <p align="center">
   <strong>Model list, sign-in and local model discovery for apps built on mj-ai.</strong>
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/@moustafa/mj-core"><img src="https://img.shields.io/npm/v/@moustafa/mj-core?style=for-the-badge&color=blue" alt="npm version"></a>
-  <a href="https://www.npmjs.com/package/@moustafa/mj-core"><img src="https://img.shields.io/npm/dm/@moustafa/mj-core?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
+  <a href="https://www.npmjs.com/package/@zahdourmoustafa/mj-core"><img src="https://img.shields.io/npm/v/@zahdourmoustafa/mj-core?style=for-the-badge&color=blue" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/@zahdourmoustafa/mj-core"><img src="https://img.shields.io/npm/dm/@zahdourmoustafa/mj-core?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
   <a href="https://github.com/zahdourmoustafa/mjcoder/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
 </p>
 
 mj-core is the shared base under [MJ Coder](https://github.com/zahdourmoustafa/mjcoder)'s desktop app and CLI. It knows every supported model (context window, image and video support, thinking levels), signs users in to their AI subscriptions, keeps those credentials fresh, and finds models running on the user's machine.
 
-It has no UI and no agent loop. Its only framework dependency is [`@moustafa/mj-ai`](https://www.npmjs.com/package/@moustafa/mj-ai).
+It has no UI and no agent loop. Its only framework dependency is [`@zahdourmoustafa/mj-ai`](https://www.npmjs.com/package/@zahdourmoustafa/mj-ai).
 
 ## Install
 
 ```bash
-npm install @moustafa/mj-core
+npm install @zahdourmoustafa/mj-core
 ```
 
 Needs Node.js 24 or newer. Ships ESM and CommonJS builds with TypeScript types.
@@ -25,7 +25,7 @@ Needs Node.js 24 or newer. Ships ESM and CommonJS builds with TypeScript types.
 ## Quick start
 
 ```ts
-import { AuthStorage, discoverLocalModels, getModel } from "@moustafa/mj-core";
+import { AuthStorage, discoverLocalModels, getModel } from "@zahdourmoustafa/mj-core";
 
 const model = getModel("claude-sonnet-5-5");
 console.log(model?.contextWindow, model?.supportsImages); // 1000000 true
@@ -62,8 +62,8 @@ console.log(models.map((m) => m.id));
 Two subpaths load only what they need, which keeps startup fast:
 
 ```ts
-import { getModel } from "@moustafa/mj-core/models";
-import { getAppPaths } from "@moustafa/mj-core/paths";
+import { getModel } from "@zahdourmoustafa/mj-core/models";
+import { getAppPaths } from "@zahdourmoustafa/mj-core/paths";
 ```
 
 Voice transcription uses two optional dependencies (`@huggingface/transformers`, `ogg-opus-decoder`). Everything else works without them.
@@ -72,10 +72,10 @@ Voice transcription uses two optional dependencies (`@huggingface/transformers`,
 
 | Package                                                                  | What it does                                                                     |
 | ------------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| [@moustafa/mj-ai](https://www.npmjs.com/package/@moustafa/mj-ai)       | One streaming API for every provider                                             |
-| [@moustafa/mj-agent](https://www.npmjs.com/package/@moustafa/mj-agent) | The agent loop: runs tools and feeds results back to the model                   |
-| **@moustafa/mj-core**                                                   | Model list, sign-in and stored credentials, local model discovery (this package) |
-| [@moustafa/mjcoder](https://www.npmjs.com/package/@moustafa/mjcoder)   | The MJ Coder coding agent: CLI, tools and sessions                               |
+| [@zahdourmoustafa/mj-ai](https://www.npmjs.com/package/@zahdourmoustafa/mj-ai)       | One streaming API for every provider                                             |
+| [@zahdourmoustafa/mj-agent](https://www.npmjs.com/package/@zahdourmoustafa/mj-agent) | The agent loop: runs tools and feeds results back to the model                   |
+| **@zahdourmoustafa/mj-core**                                                   | Model list, sign-in and stored credentials, local model discovery (this package) |
+| [@zahdourmoustafa/mjcoder](https://www.npmjs.com/package/@zahdourmoustafa/mjcoder)   | The MJ Coder coding agent: CLI, tools and sessions                               |
 
 Source, issues and the desktop app: [github.com/zahdourmoustafa/mjcoder](https://github.com/zahdourmoustafa/mjcoder).
 

@@ -36,8 +36,8 @@ import {
   clearRuntimeModels,
   toModelInfo,
   DEFAULT_LOCAL_ENDPOINTS,
-} from "@moustafa/mj-core";
-import type { Message, ContentPart, StreamResponse, ToolResult } from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-core";
+import type { Message, ContentPart, StreamResponse, ToolResult } from "@zahdourmoustafa/mj-ai";
 
 // ── Helpers ────────────────────────────────────────────────
 
@@ -663,7 +663,7 @@ describe("compactHistoricalToolCallArgs", () => {
 
 // ── compact (integration) ──────────────────────────────────
 
-vi.mock("@moustafa/mj-ai", async (importOriginal) => {
+vi.mock("@zahdourmoustafa/mj-ai", async (importOriginal) => {
   const actual = await importOriginal<Record<string, unknown>>();
   return {
     ...actual,
@@ -672,7 +672,7 @@ vi.mock("@moustafa/mj-ai", async (importOriginal) => {
 });
 
 // Must import stream AFTER mock setup
-import { ProviderError, stream, StreamResult } from "@moustafa/mj-ai";
+import { ProviderError, stream, StreamResult } from "@zahdourmoustafa/mj-ai";
 
 describe("compact", () => {
   const baseOptions = {

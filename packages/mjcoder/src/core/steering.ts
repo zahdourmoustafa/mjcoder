@@ -1,4 +1,4 @@
-import type { TextContent, ImageContent, VideoContent } from "@moustafa/mj-ai";
+import type { TextContent, ImageContent, VideoContent } from "@zahdourmoustafa/mj-ai";
 
 type ContentPart = TextContent | ImageContent | VideoContent;
 type UserContent = string | ContentPart[];

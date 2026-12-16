@@ -9,7 +9,7 @@
  * and self-correct instead of spinning.
  */
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import {
   aggregateRecentDiagnostics,
   type SessionDiagnosticsRecorder,

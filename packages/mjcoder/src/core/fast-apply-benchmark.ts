@@ -23,7 +23,7 @@
  *   MJ_FA_APPLY_PROVIDER     / MJ_FA_APPLY_MODEL      (default gemini / gemini-3.1-flash-lite)
  */
 
-import { stream, type Message, type StreamEvent, type Usage } from "@moustafa/mj-ai";
+import { stream, type Message, type StreamEvent, type Usage } from "@zahdourmoustafa/mj-ai";
 import { AuthStorage } from "./auth-storage.js";
 
 // ── Edit tasks: synthetic TS files of controlled sizes + a concrete edit ──

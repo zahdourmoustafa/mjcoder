@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import { messagesToHistoryItems } from "../cli.js";
 import { stripDoneMarkers } from "../utils/plan-steps.js";
 

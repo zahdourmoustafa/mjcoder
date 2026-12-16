@@ -8,14 +8,14 @@ import {
   lookupNearModel,
   signInWithClaudeCode,
   signOutOfClaudeCode,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";
 import { loginChatGPT, revokeChatGPTSignIn } from "../core/oauth/openai.js";
 import type { OAuthCredentials } from "../core/oauth/types.js";
 import { AUTH_PROVIDERS, type AuthMethod } from "../core/auth-providers.js";
 import type { ElicitResult } from "@modelcontextprotocol/client";
 import type { AskUserResult } from "../core/ask-user.js";
 import { readBody, json } from "./http.js";
-import { MJ_CODER_USER_AGENT } from "@moustafa/mj-ai";
+import { MJ_CODER_USER_AGENT } from "@zahdourmoustafa/mj-ai";
 import { addPickedModel, isPickedModelProvider } from "../core/provider-model-store.js";
 import { desktopGuidance } from "./desktop-guidance.js";
 import { log } from "../core/logger.js";

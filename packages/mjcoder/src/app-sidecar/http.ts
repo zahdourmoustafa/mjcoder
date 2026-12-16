@@ -1,6 +1,6 @@
 import type http from "node:http";
 import { readCappedBody } from "../utils/http-body.js";
-import { environmentSecrets, redactValue } from "@moustafa/mj-ai";
+import { environmentSecrets, redactValue } from "@zahdourmoustafa/mj-ai";
 
 // ── Daemon-level HTTP helpers (shared by the session-management routes) ─────
 // The per-session route table has its own local copies; these serve the

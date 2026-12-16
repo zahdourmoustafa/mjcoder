@@ -2,10 +2,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { SDKMessage } from "@anthropic-ai/claude-agent-sdk";
-import type { Message, ToolResult } from "@moustafa/mj-ai";
-import type { AgentEvent, AgentResult, AgentTool } from "@moustafa/mj-agent";
+import type { Message, ToolResult } from "@zahdourmoustafa/mj-ai";
+import type { AgentEvent, AgentResult, AgentTool } from "@zahdourmoustafa/mj-agent";
 import { describe, expect, it, vi } from "vitest";
-import type * as MjCore from "@moustafa/mj-core";
+import type * as MjCore from "@zahdourmoustafa/mj-core";
 import { z } from "zod";
 import { effortForThinking, renderTranscript, toUsage } from "./events.js";
 import { claudeCodeLoop, type ClaudeCodeLoopOptions } from "./loop.js";
@@ -13,7 +13,7 @@ import { fakeQuery, result, type ScriptContext } from "./__fixtures__/fake-query
 
 // Rate-limit reports go to ~/.mj/claude-code/usage.json; never touch the real one here.
 const recorded = vi.hoisted(() => [] as unknown[]);
-vi.mock("@moustafa/mj-core", async (importOriginal) => ({
+vi.mock("@zahdourmoustafa/mj-core", async (importOriginal) => ({
   ...(await importOriginal<typeof MjCore>()),
   recordClaudeCodeRateLimit: async (info: unknown) => {
     recorded.push(info);

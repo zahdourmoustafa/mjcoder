@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 import { getDefaultModel } from "./model-registry.js";
 import { resolveStartOrFallback, type ProviderAuthLookup } from "./resolve-start.js";
 

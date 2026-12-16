@@ -19,11 +19,11 @@
  * any other MJ process uses them.
  *
  * Usage:
- *   pnpm --filter @moustafa/mjcoder bench:context [--arms a,b] [--tasks t1,t2]
+ *   pnpm --filter @zahdourmoustafa/mjcoder bench:context [--arms a,b] [--tasks t1,t2]
  *     [--reps 2] [--concurrency 3] [--history 450000] [--model claude-haiku-5-5]
  *     [--timeout-min 8] [--out <dir>]
- *   pnpm --filter @moustafa/mjcoder bench:context --report <out dir>
- *   pnpm --filter @moustafa/mjcoder bench:context --selftest   (graders only, no API calls)
+ *   pnpm --filter @zahdourmoustafa/mjcoder bench:context --report <out dir>
+ *   pnpm --filter @zahdourmoustafa/mjcoder bench:context --selftest   (graders only, no API calls)
  *
  * Cost is a LIST-PRICE ESTIMATE (only Haiku 5.5 prices are encoded) and does
  * not include the compaction summary call's cache reads (only its logged
@@ -37,7 +37,7 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import type { Message, ThinkingLevel } from "@moustafa/mj-ai";
+import type { Message, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import { AgentSession } from "./agent-session.js";
 import { closeLogger, initLogger } from "./logger.js";
 import { SessionManager } from "./session-manager.js";

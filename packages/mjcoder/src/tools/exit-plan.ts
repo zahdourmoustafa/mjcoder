@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
-import type { AgentTool, ToolExecuteResult } from "@moustafa/mj-agent";
+import type { AgentTool, ToolExecuteResult } from "@zahdourmoustafa/mj-agent";
 import { resolvePath } from "./path-utils.js";
 import { extractPlanSteps } from "../utils/plan-steps.js";
 

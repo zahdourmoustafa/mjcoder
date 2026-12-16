@@ -8,9 +8,9 @@ import {
   type SDKRateLimitInfo,
   type SDKUserMessage,
 } from "@anthropic-ai/claude-agent-sdk";
-import type { AssistantMessage, Message, ThinkingLevel, UserMessage } from "@moustafa/mj-ai";
-import type { AgentEvent, AgentOptions, AgentResult } from "@moustafa/mj-agent";
-import { log, recordClaudeCodeRateLimit } from "@moustafa/mj-core";
+import type { AssistantMessage, Message, ThinkingLevel, UserMessage } from "@zahdourmoustafa/mj-ai";
+import type { AgentEvent, AgentOptions, AgentResult } from "@zahdourmoustafa/mj-agent";
+import { log, recordClaudeCodeRateLimit } from "@zahdourmoustafa/mj-core";
 import {
   SdkMessageMapper,
   effortForThinking,

@@ -1,4 +1,4 @@
-import type { Message, ToolResultContent } from "@moustafa/mj-ai";
+import type { Message, ToolResultContent } from "@zahdourmoustafa/mj-ai";
 import {
   getHistoryMessageVisibility,
   restoreUserRow,

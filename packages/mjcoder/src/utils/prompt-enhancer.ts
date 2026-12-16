@@ -5,7 +5,7 @@ import {
   type TextContent,
   type ThinkingLevel,
   type StreamResponse,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 
 /**
  * One piece of an enhanced prompt. A `text` segment is verbatim prose; a `term`

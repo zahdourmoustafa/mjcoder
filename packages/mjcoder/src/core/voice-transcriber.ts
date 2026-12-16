@@ -1,4 +1,4 @@
-// Moved to @moustafa/mj-core. Shim keeps `../core/voice-transcriber.js`
+// Moved to @zahdourmoustafa/mj-core. Shim keeps `../core/voice-transcriber.js`
 // imports working.
 export {
   setProgressCallback,
@@ -8,4 +8,4 @@ export {
   isModelLoaded,
   transcribeVoice,
   type ProgressCallback,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";

@@ -67,4 +67,4 @@ pnpm vitest run src/core/skills-routing.test.ts src/core/mj-guide-skill.test.ts
 ```
 
 If a tool or prompt description changed, regenerate the golden on purpose:
-`UPDATE_GOLDEN=1 pnpm --filter @moustafa/mjcoder test -- system-prompt.golden`.
+`UPDATE_GOLDEN=1 pnpm --filter @zahdourmoustafa/mjcoder test -- system-prompt.golden`.

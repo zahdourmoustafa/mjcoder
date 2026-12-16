@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import type { ProcessManager } from "../core/process-manager.js";
 import { killProcessTree } from "../utils/process.js";
 import { truncateTail, MAX_LINES, describeCompressed } from "./truncate.js";

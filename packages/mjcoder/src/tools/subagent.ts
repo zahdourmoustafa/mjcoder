@@ -1,8 +1,8 @@
 import { spawn } from "node:child_process";
 import { createInterface } from "node:readline";
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import { mcpServersForAgent, type AgentDefinition } from "../core/agents.js";
 import { log } from "../core/logger.js";
 import { isModelUnavailableError } from "../core/model-unavailable.js";

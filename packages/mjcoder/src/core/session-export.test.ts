@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import {
   sessionToMarkdown,
   defaultExportFilename,

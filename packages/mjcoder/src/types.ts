@@ -1,4 +1,4 @@
-import type { Message, Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import type { Message, Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 
 // ── CLI Config ─────────────────────────────────────────────
 

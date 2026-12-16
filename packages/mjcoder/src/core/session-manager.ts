@@ -8,8 +8,8 @@ import {
   type Message,
   type Provider,
   type Usage,
-} from "@moustafa/mj-ai";
-import { indeterminateOutcomeText, type AgentTurnTiming } from "@moustafa/mj-agent";
+} from "@zahdourmoustafa/mj-ai";
+import { indeterminateOutcomeText, type AgentTurnTiming } from "@zahdourmoustafa/mj-agent";
 import { log } from "./logger.js";
 
 /** Sibling turn record a sub-agent writes next to its child transcript. */

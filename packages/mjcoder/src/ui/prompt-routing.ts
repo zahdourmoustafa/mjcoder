@@ -1,7 +1,7 @@
 import { writeFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import type { Provider, TextContent, ImageContent, VideoContent } from "@moustafa/mj-ai";
+import type { Provider, TextContent, ImageContent, VideoContent } from "@zahdourmoustafa/mj-ai";
 import type { ImageAttachment } from "../utils/image.js";
 import { VIDEO_MEDIA_TYPES } from "../utils/image.js";
 import { PROMPT_COMMANDS } from "../core/prompt-commands.js";

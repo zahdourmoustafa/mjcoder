@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import { messagesToHistoryItems } from "../cli.js";
 import { PROMPT_COMMANDS } from "./prompt-commands.js";
 import { expandPromptCommand } from "./prompt-command-expansion.js";

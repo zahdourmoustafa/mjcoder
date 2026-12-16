@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { z } from "zod";
-import type { AgentTool, ToolContext } from "@moustafa/mj-agent";
+import type { AgentTool, ToolContext } from "@zahdourmoustafa/mj-agent";
 import { resolveContextLimits } from "../core/context-limits.js";
 import { DeferredToolCatalog } from "../core/mcp/deferred-catalog.js";
 import { createToolSearchTool, type CachedToolResolution } from "./tool-search.js";

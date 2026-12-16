@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/@moustafa/mjcoder"><img src="https://img.shields.io/npm/v/@moustafa/mjcoder?style=for-the-badge&color=blue" alt="npm version"></a>
-  <a href="https://www.npmjs.com/package/@moustafa/mjcoder"><img src="https://img.shields.io/npm/dm/@moustafa/mjcoder?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
+  <a href="https://www.npmjs.com/package/@zahdourmoustafa/mjcoder"><img src="https://img.shields.io/npm/v/@zahdourmoustafa/mjcoder?style=for-the-badge&color=blue" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/@zahdourmoustafa/mjcoder"><img src="https://img.shields.io/npm/dm/@zahdourmoustafa/mjcoder?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
   <a href="https://github.com/zahdourmoustafa/mjcoder"><img src="https://img.shields.io/github/stars/zahdourmoustafa/mjcoder?style=for-the-badge&label=Stars&color=yellow" alt="GitHub stars"></a>
   <a href="https://github.com/zahdourmoustafa/mjcoder/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
 </p>
@@ -31,7 +31,7 @@
 ## Get started
 
 ```bash
-npm install -g @moustafa/mjcoder
+npm install -g @zahdourmoustafa/mjcoder
 
 mjcoder login   # pick a provider and sign in
 mjcoder         # start coding in the current folder
@@ -140,14 +140,14 @@ Flags: `--provider`, `--model`, `--thinking <level>` and `--resume <id>`. Run `m
 
 ## Use it as a library
 
-The engine behind the CLI and the desktop app is exported too: `AgentSession`, the built-in tools (`createTools`), sessions, compaction, skills and the system prompt builder. For your own agent, start lower with [`@moustafa/mj-agent`](https://www.npmjs.com/package/@moustafa/mj-agent).
+The engine behind the CLI and the desktop app is exported too: `AgentSession`, the built-in tools (`createTools`), sessions, compaction, skills and the system prompt builder. For your own agent, start lower with [`@zahdourmoustafa/mj-agent`](https://www.npmjs.com/package/@zahdourmoustafa/mj-agent).
 
 | Package                                                                  | What it does                                                      |
 | ------------------------------------------------------------------------ | ----------------------------------------------------------------- |
-| [@moustafa/mj-ai](https://www.npmjs.com/package/@moustafa/mj-ai)       | One streaming API for every provider                              |
-| [@moustafa/mj-agent](https://www.npmjs.com/package/@moustafa/mj-agent) | The agent loop: runs tools and feeds results back to the model    |
-| [@moustafa/mj-core](https://www.npmjs.com/package/@moustafa/mj-core)   | Model list, sign-in and stored credentials, local model discovery |
-| **@moustafa/mjcoder**                                                   | The MJ Coder coding agent: CLI, tools and sessions (this package) |
+| [@zahdourmoustafa/mj-ai](https://www.npmjs.com/package/@zahdourmoustafa/mj-ai)       | One streaming API for every provider                              |
+| [@zahdourmoustafa/mj-agent](https://www.npmjs.com/package/@zahdourmoustafa/mj-agent) | The agent loop: runs tools and feeds results back to the model    |
+| [@zahdourmoustafa/mj-core](https://www.npmjs.com/package/@zahdourmoustafa/mj-core)   | Model list, sign-in and stored credentials, local model discovery |
+| **@zahdourmoustafa/mjcoder**                                                   | The MJ Coder coding agent: CLI, tools and sessions (this package) |
 
 ## Community
 

@@ -1,4 +1,4 @@
-import type { ThinkingLevel } from "@moustafa/mj-ai";
+import type { ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 
 const THINKING_LEVELS = new Set<ThinkingLevel>(["low", "medium", "high", "xhigh", "max", "ultra"]);
 

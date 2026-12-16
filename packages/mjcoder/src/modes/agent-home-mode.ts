@@ -1,9 +1,9 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import { AgentHomeClient, type AgentSession as AHSession } from "@kenkaiiii/agent-home-sdk";
 import { AgentSession, paidModelRefusal } from "../core/agent-session.js";
-import { isAbortError } from "@moustafa/mj-agent";
+import { isAbortError } from "@zahdourmoustafa/mj-agent";
 import chalk from "chalk";
 import { formatUserError } from "../utils/error-handler.js";
 import { log, closeLogger } from "../core/logger.js";

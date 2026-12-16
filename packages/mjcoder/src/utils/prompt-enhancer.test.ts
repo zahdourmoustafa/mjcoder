@@ -1,4 +1,4 @@
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import {
   stream,
@@ -6,10 +6,10 @@ import {
   type StopReason,
   type StreamEvent,
   type StreamResponse,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 import { ENHANCER_SYSTEM_PROMPT, enhancePrompt, parseEnhanced } from "./prompt-enhancer.js";
 
-vi.mock("@moustafa/mj-ai", async (importOriginal) => ({
+vi.mock("@zahdourmoustafa/mj-ai", async (importOriginal) => ({
   ...(await importOriginal<Record<string, unknown>>()),
   stream: vi.fn(),
 }));

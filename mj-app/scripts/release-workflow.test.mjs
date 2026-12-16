@@ -14,10 +14,10 @@ describe("release framework build", () => {
   it("builds all retained packages in dependency order", () => {
     const commands = buildStep.match(/^ {10}pnpm --filter .+$/gm)?.map((line) => line.trim());
     expect(commands).toEqual([
-      "pnpm --filter @moustafa/mj-ai build",
-      "pnpm --filter @moustafa/mj-agent build",
-      "pnpm --filter @moustafa/mj-core build",
-      "pnpm --filter @moustafa/mjcoder build",
+      "pnpm --filter @zahdourmoustafa/mj-ai build",
+      "pnpm --filter @zahdourmoustafa/mj-agent build",
+      "pnpm --filter @zahdourmoustafa/mj-core build",
+      "pnpm --filter @zahdourmoustafa/mjcoder build",
     ]);
   });
 

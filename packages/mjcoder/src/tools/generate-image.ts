@@ -1,8 +1,8 @@
 import path from "node:path";
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { z } from "zod";
-import { MJ_CODER_USER_AGENT } from "@moustafa/mj-ai";
-import type { AgentTool, StructuredToolResult, ToolContext } from "@moustafa/mj-agent";
+import { MJ_CODER_USER_AGENT } from "@zahdourmoustafa/mj-ai";
+import type { AgentTool, StructuredToolResult, ToolContext } from "@zahdourmoustafa/mj-agent";
 import { resolvePath } from "./path-utils.js";
 import {
   IMAGE_MEDIA_TYPES,

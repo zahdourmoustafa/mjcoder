@@ -1,5 +1,5 @@
 import crypto from "node:crypto";
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 
 /** Session-file entry recording which Claude Code session has seen our history. */
 export const CLAUDE_CODE_SESSION_KIND = "claude_code_session";

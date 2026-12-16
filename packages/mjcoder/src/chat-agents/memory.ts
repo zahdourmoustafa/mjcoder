@@ -4,8 +4,8 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
-import { withFileLock } from "@moustafa/mj-core";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
+import { withFileLock } from "@zahdourmoustafa/mj-core";
 
 export const MEMORY_SOFT_LIMIT = 60;
 export const MEMORY_HARD_LIMIT = 90;

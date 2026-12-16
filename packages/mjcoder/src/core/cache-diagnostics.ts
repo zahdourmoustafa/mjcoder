@@ -5,7 +5,7 @@ import {
   type Message,
   type PreparedContext,
   type Usage,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 import { resolveCacheTtl, type CacheTouch } from "./cache-expiry.js";
 
 /** Digests never leave this instance. Canonical object keys avoid spurious edits on resume. */

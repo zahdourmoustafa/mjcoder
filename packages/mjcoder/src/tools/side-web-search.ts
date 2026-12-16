@@ -1,4 +1,4 @@
-import { stream, type ServerToolDefinition, type Usage } from "@moustafa/mj-ai";
+import { stream, type ServerToolDefinition, type Usage } from "@zahdourmoustafa/mj-ai";
 import { claudeCodeComplete, type ClaudeCodeProcess } from "../core/claude-code/complete.js";
 
 export interface SideSearchRequest {

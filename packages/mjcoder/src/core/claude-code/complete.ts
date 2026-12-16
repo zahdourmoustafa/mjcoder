@@ -9,14 +9,14 @@ import type {
   StreamResponse,
   ThinkingLevel,
   UserMessage,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 import {
   claudeCodeEnv,
   ensureClaudeCodeBinary,
   log,
   resolveClaudeCodeBinary,
   type AuthStorage,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";
 import {
   effortForThinking,
   fromSdkContentBlock,

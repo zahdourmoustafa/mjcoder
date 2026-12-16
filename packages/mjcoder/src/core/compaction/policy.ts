@@ -1,4 +1,4 @@
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 
 export const DEFAULT_COMPACTION_THRESHOLD = 0.85;
 

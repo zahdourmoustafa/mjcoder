@@ -2,16 +2,16 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { SDKMessage, SDKUserMessage } from "@anthropic-ai/claude-agent-sdk";
-import type { Message } from "@moustafa/mj-ai";
-import type { AgentEvent, AgentTool } from "@moustafa/mj-agent";
+import type { Message } from "@zahdourmoustafa/mj-ai";
+import type { AgentEvent, AgentTool } from "@zahdourmoustafa/mj-agent";
 import { describe, expect, it, vi } from "vitest";
-import type * as MjCore from "@moustafa/mj-core";
+import type * as MjCore from "@zahdourmoustafa/mj-core";
 import { z } from "zod";
 import { fakeQuery, result, type ScriptContext } from "./__fixtures__/fake-query.js";
 import { ClaudeCodeLiveSession, type ClaudeCodeLoopOptions } from "./live-session.js";
 
 // Rate-limit reports go to ~/.mj/claude-code/usage.json; never touch the real one here.
-vi.mock("@moustafa/mj-core", async (importOriginal) => ({
+vi.mock("@zahdourmoustafa/mj-core", async (importOriginal) => ({
   ...(await importOriginal<typeof MjCore>()),
   recordClaudeCodeRateLimit: async () => {},
 }));

@@ -1,4 +1,4 @@
-import type { Message, MessageProvenance } from "@moustafa/mj-ai";
+import type { Message, MessageProvenance } from "@zahdourmoustafa/mj-ai";
 import { isNotificationText } from "./steering.js";
 
 const COMPACTION_SUMMARY_PREFIX = "[Previous conversation summary]";

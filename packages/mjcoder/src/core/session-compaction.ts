@@ -1,5 +1,5 @@
 import crypto from "node:crypto";
-import type { Message, Provider } from "@moustafa/mj-ai";
+import type { Message, Provider } from "@zahdourmoustafa/mj-ai";
 import { getHistoryMessageVisibility } from "./session-history.js";
 import type { SessionManager, MessageEntry, LabelEntry } from "./session-manager.js";
 

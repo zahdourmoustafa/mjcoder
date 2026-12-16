@@ -1,4 +1,4 @@
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import { isKimiCodingEndpoint } from "./kimi-region.js";
 import {
   GEMINI_API_KEY,

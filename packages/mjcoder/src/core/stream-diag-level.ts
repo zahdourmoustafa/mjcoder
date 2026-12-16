@@ -1,4 +1,4 @@
-import type { LogLevel } from "@moustafa/mj-core";
+import type { LogLevel } from "@zahdourmoustafa/mj-core";
 
 /**
  * Per-request step markers that fire on every model call and carry almost no

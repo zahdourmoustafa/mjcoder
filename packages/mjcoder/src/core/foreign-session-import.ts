@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
-import type { ContentPart, Message, Provider, ToolResult } from "@moustafa/mj-ai";
+import type { ContentPart, Message, Provider, ToolResult } from "@zahdourmoustafa/mj-ai";
 import {
   APP_MARKER_CUSTOM_KIND,
   type AppMarkerPayload,

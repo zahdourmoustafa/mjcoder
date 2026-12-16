@@ -1,4 +1,4 @@
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import { getMaxThinkingLevel, getModel } from "./model-registry.js";
 
 const OPENAI_GPT_THINKING_LEVELS: readonly ThinkingLevel[] = ["medium", "high", "xhigh"];

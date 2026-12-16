@@ -1,6 +1,6 @@
 import { z } from "zod";
-import type { AgentTool, ToolContext } from "@moustafa/mj-agent";
-import { sliceHead } from "@moustafa/mj-ai";
+import type { AgentTool, ToolContext } from "@zahdourmoustafa/mj-agent";
+import { sliceHead } from "@zahdourmoustafa/mj-ai";
 import { extractToMarkdown } from "./html-extract.js";
 import { extractPdfText, PdfExtractorUnavailable } from "./pdf-extract.js";
 import { checkUrlPolicy, withNetworkPolicy, type GetNetworkPolicy } from "../core/network-guard.js";

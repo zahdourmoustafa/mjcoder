@@ -1,7 +1,7 @@
 import path from "node:path";
 import os from "node:os";
 import crypto from "node:crypto";
-import type { Message, Provider } from "@moustafa/mj-ai";
+import type { Message, Provider } from "@zahdourmoustafa/mj-ai";
 import type { SessionHeader, SessionMessageEntry, SessionEntry, SessionInfo } from "./types.js";
 import {
   SessionManager,

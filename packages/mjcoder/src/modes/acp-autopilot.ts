@@ -5,8 +5,8 @@
  * session, long cache retention, and the project's Ken model pin when one is
  * valid (otherwise Ken follows MJ Coder's model, as on the desktop).
  */
-import type { Provider } from "@moustafa/mj-ai";
-import { getModel } from "@moustafa/mj-core";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
+import { getModel } from "@zahdourmoustafa/mj-core";
 import { AgentSession } from "../core/agent-session.js";
 import { buildKenAutopilotSystemPrompt } from "../core/ken-prompt.js";
 import { validateKenModelPref } from "../core/ken-model.js";

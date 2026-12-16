@@ -1,5 +1,5 @@
-import type { Message } from "@moustafa/mj-ai";
-import type { AgentEvent, AgentResult } from "@moustafa/mj-agent";
+import type { Message } from "@zahdourmoustafa/mj-ai";
+import type { AgentEvent, AgentResult } from "@zahdourmoustafa/mj-agent";
 import { ClaudeCodeLiveSession, type ClaudeCodeLoopOptions } from "./live-session.js";
 
 export type {

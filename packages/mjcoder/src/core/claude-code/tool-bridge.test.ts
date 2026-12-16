@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import type { AgentEvent, AgentTool } from "@moustafa/mj-agent";
+import type { AgentEvent, AgentTool } from "@zahdourmoustafa/mj-agent";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { z } from "zod";
 import { createEditTool } from "../../tools/edit.js";

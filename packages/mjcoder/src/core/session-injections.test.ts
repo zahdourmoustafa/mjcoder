@@ -24,8 +24,8 @@ import {
   palsuText,
   palsuToolCall,
   type PalsuProviderHandle,
-} from "@moustafa/mj-ai";
-import type { Message } from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import { useFakeHome } from "../test-support/fake-home.js";
 import type { AgentNotificationQueue } from "./agent-notifications.js";
 import { STEERING_PREFIX, NOTIFICATION_PREFIX } from "./steering.js";

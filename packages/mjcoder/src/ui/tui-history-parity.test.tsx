@@ -487,7 +487,7 @@ const parityCaseByKind = {
   update_notice: {
     kind: "update_notice",
     id: "update-notice",
-    text: "Ken just pushed a fresh update — 4.3.214 → 4.3.215! I'll grab it on next launch (or run npm install -g @moustafa/mjcoder@latest if you can't wait).",
+    text: "Ken just pushed a fresh update — 4.3.214 → 4.3.215! I'll grab it on next launch (or run npm install -g @zahdourmoustafa/mjcoder@latest if you can't wait).",
   },
   compacting: { kind: "compacting", id: "compacting" },
   compacted: {

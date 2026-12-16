@@ -1,5 +1,5 @@
 import chalk from "chalk";
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 import { renderLogoBlock } from "../cli/shared.js";
 import { AUTH_PROVIDERS } from "../core/auth-providers.js";
 

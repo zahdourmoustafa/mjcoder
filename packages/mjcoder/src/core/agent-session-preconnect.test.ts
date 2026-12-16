@@ -1,8 +1,8 @@
 import { describe, expect, it, vi } from "vitest";
-import { preconnectProvider } from "@moustafa/mj-ai";
+import { preconnectProvider } from "@zahdourmoustafa/mj-ai";
 import { AgentSession } from "./agent-session.js";
 
-vi.mock("@moustafa/mj-ai", async (importOriginal) => ({
+vi.mock("@zahdourmoustafa/mj-ai", async (importOriginal) => ({
   ...(await importOriginal<Record<string, unknown>>()),
   preconnectProvider: vi.fn(() => undefined),
 }));

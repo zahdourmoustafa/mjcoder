@@ -2,14 +2,14 @@ import path from "node:path";
 import fs from "node:fs/promises";
 import fsSync from "node:fs";
 import { createHash } from "node:crypto";
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
-import { getAppPaths, withoutPaidTier, type AppPaths } from "@moustafa/mj-core";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
+import { getAppPaths, withoutPaidTier, type AppPaths } from "@zahdourmoustafa/mj-core";
 import type { ThemeName } from "./ui/theme/theme.js";
 
 export const APP_NAME = "mjcoder";
 export const VERSION = "0.0.1";
 
-// getAppPaths + AppPaths now live in @moustafa/mj-core. Re-exported here so the
+// getAppPaths + AppPaths now live in @zahdourmoustafa/mj-core. Re-exported here so the
 // many `./config.js` importers keep resolving them unchanged.
 export { getAppPaths };
 export type { AppPaths };

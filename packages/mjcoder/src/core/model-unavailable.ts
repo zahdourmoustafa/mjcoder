@@ -1,4 +1,4 @@
-import { ProviderError } from "@moustafa/mj-ai";
+import { ProviderError } from "@zahdourmoustafa/mj-ai";
 
 /**
  * Whether a failure message means the selected model cannot be used at all —

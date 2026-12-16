@@ -1,5 +1,5 @@
 import path from "node:path";
-import type { ToolCall, ToolResult } from "@moustafa/mj-ai";
+import type { ToolCall, ToolResult } from "@zahdourmoustafa/mj-ai";
 import { recordRead, type ReadTracker } from "./read-tracker.js";
 import type { ToolOperations } from "./operations.js";
 import { resolvePath } from "./path-utils.js";

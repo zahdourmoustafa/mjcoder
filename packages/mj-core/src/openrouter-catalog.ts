@@ -1,4 +1,4 @@
-import type { ThinkingLevel } from "@moustafa/mj-ai";
+import type { ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import type { ModelInfo } from "./model-registry.js";
 
 /** mj-ai's OPENROUTER_BASE_URL — where the openrouter transport goes with no override. */

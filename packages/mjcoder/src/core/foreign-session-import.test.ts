@@ -3,7 +3,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import type { AssistantMessage, Message } from "@moustafa/mj-ai";
+import type { AssistantMessage, Message } from "@zahdourmoustafa/mj-ai";
 import {
   detectForeignFormat,
   importForeignSession,

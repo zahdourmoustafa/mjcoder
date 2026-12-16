@@ -1,4 +1,4 @@
-import { REDACTION_MARKER, environmentSecrets, redactText } from "@moustafa/mj-ai";
+import { REDACTION_MARKER, environmentSecrets, redactText } from "@zahdourmoustafa/mj-ai";
 
 /**
  * Tool output passes through secret redaction before the model sees it, so a

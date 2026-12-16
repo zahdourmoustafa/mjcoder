@@ -5,7 +5,7 @@ import {
   type ContentPart,
   type ToolResult,
   type StreamResponse,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 import { estimateConversationTokens, estimateMessageTokens } from "./token-estimator.js";
 import { findLatestHumanQuery, selectQueryAwareContext } from "./query-aware-selector.js";
 import { getSummaryModel, getContextWindow, getModel } from "../model-registry.js";

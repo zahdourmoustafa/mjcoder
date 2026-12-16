@@ -1,4 +1,4 @@
-// Moved to @moustafa/mj-core. Shim keeps `../core/telegram.js` imports working.
+// Moved to @zahdourmoustafa/mj-core. Shim keeps `../core/telegram.js` imports working.
 export {
   TelegramBot,
   type TelegramConfig,
@@ -6,4 +6,4 @@ export {
   type InlineButton,
   type TelegramMessage,
   type TelegramVoiceMessage,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";

@@ -13,7 +13,7 @@ import { refreshChatGPTToken } from "./oauth/openai.js";
 import { withFileLock } from "./file-lock.js";
 import { log } from "./logger.js";
 import { isHiddenProvider } from "./hidden-providers.js";
-import { LOCAL_NO_API_KEY } from "@moustafa/mj-ai";
+import { LOCAL_NO_API_KEY } from "@zahdourmoustafa/mj-ai";
 import { detectMiniMaxBaseUrl } from "./minimax-region.js";
 import { detectXiaomiTokenPlanBaseUrl } from "./xiaomi-region.js";
 import { KIMI_CODE_DEFAULT_BASE_URL, detectKimiCodeBaseUrl } from "./kimi-region.js";

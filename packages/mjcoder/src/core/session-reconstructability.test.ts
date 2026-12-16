@@ -21,8 +21,8 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { registerPalsuProvider, type PalsuProviderHandle } from "@moustafa/mj-ai";
-import type { Message } from "@moustafa/mj-ai";
+import { registerPalsuProvider, type PalsuProviderHandle } from "@zahdourmoustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import { useFakeHome } from "../test-support/fake-home.js";
 import type * as CompactorModule from "./compaction/compactor.js";
 

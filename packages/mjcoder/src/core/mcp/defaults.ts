@@ -1,4 +1,4 @@
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 import type { MCPServerConfig } from "./types.js";
 import { loadServers } from "./store.js";
 import { getModel } from "../model-registry.js";

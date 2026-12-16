@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { log } from "../core/logger.js";
 import { createTaskRecord, loadTasks, saveTasks } from "../core/tasks-store.js";
 

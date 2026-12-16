@@ -29,7 +29,7 @@ interface InstallInfo {
 }
 
 export interface AutoUpdateConfig {
-  /** npm package to self-update, e.g. "@moustafa/mjcoder". */
+  /** npm package to self-update, e.g. "@zahdourmoustafa/mjcoder". */
   packageName: string;
   /**
    * Absolute path to this app's update-state.json, or a thunk resolving it.

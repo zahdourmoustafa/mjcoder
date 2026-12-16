@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { clearRuntimeModels, getModel } from "@moustafa/mj-core";
+import { clearRuntimeModels, getModel } from "@zahdourmoustafa/mj-core";
 import { addPickedModel, loadPickedModelsSync } from "./provider-model-store.js";
 
 const ROW = { id: "Qwen/Qwen4-35B-A3B", context_length: 1_048_576, max_completion_tokens: 32_768 };

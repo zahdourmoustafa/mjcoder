@@ -1,12 +1,12 @@
-// The update engine now lives in @moustafa/mj-core. This module pins it to
+// The update engine now lives in @zahdourmoustafa/mj-core. This module pins it to
 // mjcoder's npm package + state file, keeping the "mjcoder"-branded surface and
 // the same exported function names so consumers/tests are unchanged.
 import path from "node:path";
 import os from "node:os";
-import { createAutoUpdater } from "@moustafa/mj-core";
+import { createAutoUpdater } from "@zahdourmoustafa/mj-core";
 
 const updater = createAutoUpdater({
-  packageName: "@moustafa/mjcoder",
+  packageName: "@zahdourmoustafa/mjcoder",
   stateFilePath: () => path.join(os.homedir(), ".mj", "update-state.json"),
 });
 

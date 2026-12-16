@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 import { getListedModels, getModelsForProvider, isHiddenProvider } from "./model-registry.js";
 import {
   AUTH_PROVIDERS,

@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { MAX_PROCESS_WAIT_MS, type ProcessManager } from "../core/process-manager.js";
 import { truncateTail, describeCompressed } from "./truncate.js";
 import { compressToolOutput } from "./compress.js";

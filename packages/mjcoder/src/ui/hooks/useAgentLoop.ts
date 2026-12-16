@@ -7,8 +7,8 @@ import {
   type AgentTool,
   type AgentTurnTiming,
   type TransformContextOptions,
-} from "@moustafa/mj-agent";
-import { ProviderError } from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-agent";
+import { ProviderError } from "@zahdourmoustafa/mj-ai";
 import type {
   Message,
   Provider,
@@ -16,7 +16,7 @@ import type {
   TextContent,
   ImageContent,
   VideoContent,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 import {
   CycleDetector,
   detectTextRepetition,

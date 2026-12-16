@@ -1,4 +1,4 @@
-import { resolveToolSchema } from "@moustafa/mj-ai";
+import { resolveToolSchema } from "@zahdourmoustafa/mj-ai";
 import type { AgentTool } from "./types.js";
 
 /**

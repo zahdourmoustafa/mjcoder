@@ -1,4 +1,4 @@
-import type { AgentEvent } from "@moustafa/mj-agent";
+import type { AgentEvent } from "@zahdourmoustafa/mj-agent";
 import type { SubAgentSnapshot } from "./subagent-manager.js";
 
 // ── Event Map ──────────────────────────────────────────────

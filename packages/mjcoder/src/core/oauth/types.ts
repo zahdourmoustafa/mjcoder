@@ -1,3 +1,3 @@
-// Moved to @moustafa/mj-core. Shim keeps relative imports + the
-// `@moustafa/mjcoder/auth` subpath resolving unchanged.
-export type { OAuthCredentials, OAuthLoginCallbacks } from "@moustafa/mj-core";
+// Moved to @zahdourmoustafa/mj-core. Shim keeps relative imports + the
+// `@zahdourmoustafa/mjcoder/auth` subpath resolving unchanged.
+export type { OAuthCredentials, OAuthLoginCallbacks } from "@zahdourmoustafa/mj-core";

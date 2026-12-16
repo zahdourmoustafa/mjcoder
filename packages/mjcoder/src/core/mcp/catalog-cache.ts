@@ -1,6 +1,6 @@
 import crypto from "node:crypto";
 import fs from "node:fs/promises";
-import { getAppPaths } from "@moustafa/mj-core";
+import { getAppPaths } from "@zahdourmoustafa/mj-core";
 import { log } from "../logger.js";
 import type { MCPServerConfig } from "./types.js";
 

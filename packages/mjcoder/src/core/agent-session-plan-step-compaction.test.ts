@@ -19,12 +19,12 @@ import {
   type StreamEvent,
   type StreamOptions,
   type StreamResponse,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 import type * as CompactorModule from "./compaction/compactor.js";
 import type * as McpModule from "./mcp/index.js";
 import { useFakeHome } from "../test-support/fake-home.js";
 
-vi.mock("@moustafa/mj-ai", async (importOriginal) => ({
+vi.mock("@zahdourmoustafa/mj-ai", async (importOriginal) => ({
   ...(await importOriginal<Record<string, unknown>>()),
   stream: vi.fn(),
 }));

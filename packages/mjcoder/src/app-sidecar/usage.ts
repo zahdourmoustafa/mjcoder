@@ -5,7 +5,7 @@ import {
   SubscriptionUsageError,
   type SubscriptionUsageProvider,
   type SubscriptionUsageSnapshot,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";
 import type { AuthStorage } from "../core/auth-storage.js";
 import { log } from "../core/logger.js";
 

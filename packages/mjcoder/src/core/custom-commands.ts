@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { getAppPaths } from "@moustafa/mj-core";
+import { getAppPaths } from "@zahdourmoustafa/mj-core";
 import { parseSkillFile } from "./skills.js";
 
 export interface CustomCommand {

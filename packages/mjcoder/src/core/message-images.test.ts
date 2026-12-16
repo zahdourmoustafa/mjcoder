@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import { normalizeMessageImages } from "./message-images.js";
 
 async function oversizedPng(): Promise<Buffer> {

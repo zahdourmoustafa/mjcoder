@@ -9,9 +9,9 @@ import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type * as McpModule from "./mcp/index.js";
 import { useFakeHome } from "../test-support/fake-home.js";
-import { stream, StreamResult, type StreamEvent, type StreamResponse } from "@moustafa/mj-ai";
+import { stream, StreamResult, type StreamEvent, type StreamResponse } from "@zahdourmoustafa/mj-ai";
 
-vi.mock("@moustafa/mj-ai", async (importOriginal) => ({
+vi.mock("@zahdourmoustafa/mj-ai", async (importOriginal) => ({
   ...(await importOriginal<Record<string, unknown>>()),
   stream: vi.fn(),
 }));

@@ -1,4 +1,4 @@
-import { formatError } from "@moustafa/mj-ai";
+import { formatError } from "@zahdourmoustafa/mj-ai";
 import { log } from "../core/logger.js";
 import type { ErrorItem } from "./app-items.js";
 

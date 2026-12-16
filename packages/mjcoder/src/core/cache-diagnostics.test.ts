@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Message, PreparedContext, Usage } from "@moustafa/mj-ai";
+import type { Message, PreparedContext, Usage } from "@zahdourmoustafa/mj-ai";
 import { CacheDiagnostics, type CacheRequestObservation } from "./cache-diagnostics.js";
 
 function context(messages: Message[], extra: Partial<PreparedContext> = {}): PreparedContext {

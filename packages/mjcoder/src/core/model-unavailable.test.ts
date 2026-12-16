@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ProviderError } from "@moustafa/mj-ai";
+import { ProviderError } from "@zahdourmoustafa/mj-ai";
 import { isModelUnavailableError, isModelUnavailableFailure } from "./model-unavailable.js";
 
 describe("isModelUnavailableError", () => {

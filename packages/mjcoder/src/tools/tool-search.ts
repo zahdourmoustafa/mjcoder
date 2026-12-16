@@ -1,6 +1,6 @@
 import { z } from "zod";
-import { resolveToolSchema } from "@moustafa/mj-ai";
-import type { AgentTool } from "@moustafa/mj-agent";
+import { resolveToolSchema } from "@zahdourmoustafa/mj-ai";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { CONTEXT_LIMITS, type ContextLimits } from "../core/context-limits.js";
 import type { DeferredToolCatalog } from "../core/mcp/deferred-catalog.js";
 

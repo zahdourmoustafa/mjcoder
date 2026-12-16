@@ -20,8 +20,8 @@ import {
   lookupNearModel,
   signInWithClaudeCode,
   signOutOfClaudeCode,
-} from "@moustafa/mj-core";
-import { MJ_CODER_USER_AGENT } from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-core";
+import { MJ_CODER_USER_AGENT } from "@zahdourmoustafa/mj-ai";
 import { addPickedModel, isPickedModelProvider } from "../core/provider-model-store.js";
 import { SettingsManager } from "../core/settings-manager.js";
 import { getAuthProvider, describeAuthMethods } from "../core/auth-providers.js";

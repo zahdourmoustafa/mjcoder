@@ -1,4 +1,4 @@
-import type { ThinkingLevel } from "@moustafa/mj-ai";
+import type { ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import type { ModelInfo } from "./model-registry.js";
 
 /** The two OpenCode Console plans, each with its own endpoint and model list. */

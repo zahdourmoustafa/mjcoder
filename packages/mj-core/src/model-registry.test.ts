@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { FAST_MODE_SUFFIX, resolveFastModeModel } from "@moustafa/mj-ai";
+import { FAST_MODE_SUFFIX, resolveFastModeModel } from "@zahdourmoustafa/mj-ai";
 import { GLM_CODING_PLAN_KEY, XIAOMI_CREDITS_KEY } from "./auth-storage.js";
 import {
   MODELS,

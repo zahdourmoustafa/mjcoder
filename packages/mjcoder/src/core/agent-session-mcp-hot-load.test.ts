@@ -8,13 +8,13 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type * as MjAgentModule from "@moustafa/mj-agent";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type * as MjAgentModule from "@zahdourmoustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { useFakeHome } from "../test-support/fake-home.js";
 import type { MCPServerConfig } from "./mcp/types.js";
 
-vi.mock("@moustafa/mj-agent", async () => {
-  const actual = await vi.importActual<typeof MjAgentModule>("@moustafa/mj-agent");
+vi.mock("@zahdourmoustafa/mj-agent", async () => {
+  const actual = await vi.importActual<typeof MjAgentModule>("@zahdourmoustafa/mj-agent");
   return { ...actual, agentLoop: vi.fn(() => (async function* emptyLoop() {})()) };
 });
 

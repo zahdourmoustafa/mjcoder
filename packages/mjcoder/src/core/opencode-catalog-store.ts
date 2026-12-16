@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { MJ_CODER_USER_AGENT } from "@moustafa/mj-ai";
+import { MJ_CODER_USER_AGENT } from "@zahdourmoustafa/mj-ai";
 import {
   OPENCODE_CATALOG_URLS,
   OPENCODE_PROVIDERS,
@@ -9,7 +9,7 @@ import {
   parseOpenCodeCatalog,
   setProviderCatalog,
   type OpenCodeProvider,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";
 import { atomicWrite } from "./session-storage.js";
 
 /**

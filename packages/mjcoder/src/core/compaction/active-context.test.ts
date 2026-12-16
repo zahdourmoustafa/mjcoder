@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Message, Usage } from "@moustafa/mj-ai";
+import type { Message, Usage } from "@zahdourmoustafa/mj-ai";
 import { calculateActiveContextTokens } from "./active-context.js";
 import { shouldCompact } from "./compactor.js";
 import { resolveCompactionPolicy } from "./policy.js";

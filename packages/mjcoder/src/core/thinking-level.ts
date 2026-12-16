@@ -1,4 +1,4 @@
-// Moved to @moustafa/mj-core. This shim re-exports it so existing relative
+// Moved to @zahdourmoustafa/mj-core. This shim re-exports it so existing relative
 // imports (`./thinking-level.js`) keep resolving unchanged.
 export {
   getSupportedThinkingLevels,
@@ -6,4 +6,4 @@ export {
   isThinkingLevelSupported,
   getNextThinkingLevel,
   clampThinkingForPlanMode,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";

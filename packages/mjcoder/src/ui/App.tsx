@@ -18,9 +18,9 @@ import {
   killTask,
 } from "./stores/taskbar-store.js";
 import { playNotificationSound } from "../utils/sound.js";
-import { type Message, type Provider, type ThinkingLevel, type TextContent } from "@moustafa/mj-ai";
+import { type Message, type Provider, type ThinkingLevel, type TextContent } from "@zahdourmoustafa/mj-ai";
 import { downscaleForPreview, extractMediaPaths, type ImageAttachment } from "../utils/image.js";
-import type { AgentTool, AgentTurnTiming } from "@moustafa/mj-agent";
+import type { AgentTool, AgentTurnTiming } from "@zahdourmoustafa/mj-agent";
 import {
   buildSubAgentCompletionFollowUp,
   type SubAgentManager,
@@ -74,7 +74,7 @@ import { DeferredToolCatalog } from "../core/mcp/deferred-catalog.js";
 import { createToolSearchTool } from "../tools/tool-search.js";
 import { getAllMcpServers, usesZaiMcpServers } from "../core/mcp/index.js";
 import type { AuthStorage } from "../core/auth-storage.js";
-import { apiKeyStorageKeys } from "@moustafa/mj-core";
+import { apiKeyStorageKeys } from "@zahdourmoustafa/mj-core";
 import { resolveClaudeCodeProcess } from "../core/claude-code/complete.js";
 import {
   trimFlushedItems,

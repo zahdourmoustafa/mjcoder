@@ -17,7 +17,7 @@
  * Probing never throws: an unreachable server is a normal state (the user just
  * doesn't have it running), not an error to surface.
  */
-import { LOCAL_NO_API_KEY, localBearerKey } from "@moustafa/mj-ai";
+import { LOCAL_NO_API_KEY, localBearerKey } from "@zahdourmoustafa/mj-ai";
 import type { ModelInfo } from "./model-registry.js";
 import { log } from "./logger.js";
 

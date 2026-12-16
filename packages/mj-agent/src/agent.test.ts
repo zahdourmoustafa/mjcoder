@@ -1,8 +1,8 @@
 import { describe, it, expect, vi, afterEach } from "vitest";
 import { z } from "zod";
-import { registerPalsuProvider, palsuText, palsuToolCall } from "@moustafa/mj-ai";
-import type { Message } from "@moustafa/mj-ai";
-import type { PalsuProviderHandle } from "@moustafa/mj-ai";
+import { registerPalsuProvider, palsuText, palsuToolCall } from "@zahdourmoustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
+import type { PalsuProviderHandle } from "@zahdourmoustafa/mj-ai";
 import { Agent } from "./agent.js";
 import type { AgentEvent, AgentTool } from "./types.js";
 

@@ -4,7 +4,7 @@
  * same way.
  */
 import { promises as fs } from "node:fs";
-import type { MessageProvenance } from "@moustafa/mj-ai";
+import type { MessageProvenance } from "@zahdourmoustafa/mj-ai";
 import { goalWasInterrupted, type GoalRecord } from "./goals-store.js";
 import { goalRunLive } from "./goal-run-marker.js";
 import { formatRelativeTime } from "./project-discovery.js";

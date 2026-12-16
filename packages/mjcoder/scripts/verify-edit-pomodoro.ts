@@ -8,7 +8,7 @@
  *   2. NEW path — same edit with replace_all: true → must succeed.
  *   3. Mixed batch — replace_all + sequential edits in one call → must succeed.
  *
- * Run: pnpm --filter @moustafa/mjcoder build && \
+ * Run: pnpm --filter @zahdourmoustafa/mjcoder build && \
  *      node packages/mjcoder/dist/scripts/verify-edit-pomodoro.js
  */
 import fs from "node:fs/promises";

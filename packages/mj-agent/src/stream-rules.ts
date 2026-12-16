@@ -15,7 +15,7 @@
  * rules see `\n`, `"`, etc. as the model meant them, not as JSON escapes.
  */
 
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 
 /** Which streamed output a rule watches. Thinking is never matched. */
 export type StreamRuleScope = "text" | "tool" | "both";

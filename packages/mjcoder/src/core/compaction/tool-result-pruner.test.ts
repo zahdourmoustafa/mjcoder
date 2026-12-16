@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { ContentPart, Message, ToolCall, ToolResult } from "@moustafa/mj-ai";
+import type { ContentPart, Message, ToolCall, ToolResult } from "@zahdourmoustafa/mj-ai";
 import {
   PRUNE_MINIMUM_TOKENS,
   pruneMinimumTokens,

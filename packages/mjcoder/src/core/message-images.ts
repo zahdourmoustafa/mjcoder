@@ -1,4 +1,4 @@
-import type { ImageContent, Message } from "@moustafa/mj-ai";
+import type { ImageContent, Message } from "@zahdourmoustafa/mj-ai";
 import { shrinkToFit } from "../utils/image.js";
 
 function imageBlocks(message: Message): ImageContent[] {

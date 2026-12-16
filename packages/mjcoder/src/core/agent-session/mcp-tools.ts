@@ -1,4 +1,4 @@
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { z } from "zod";
 import { log } from "../logger.js";
 import { MCPClientManager, type MCPElicitHandler } from "../mcp/index.js";

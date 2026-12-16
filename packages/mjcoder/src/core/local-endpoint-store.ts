@@ -19,7 +19,7 @@ import {
   clearLocalDiscoveryCache,
   withFileLock,
   type LocalEndpoint,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";
 import { atomicWrite } from "./session-storage.js";
 
 /** What the caller supplies when adding an endpoint. */

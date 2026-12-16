@@ -16,7 +16,7 @@ import { USER_INSTRUCTIONS_HEADER } from "./autopilot-gate.js";
 import { frameAutopilotInjection } from "./autopilot-cycle.js";
 import { PROMPT_COMMANDS } from "./prompt-commands.js";
 import { createTools } from "../tools/index.js";
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 
 // Mirror the sidecar's Ken allow-list so the filter test tracks the real set.
 const KEN_ALLOWED_TOOLS = [

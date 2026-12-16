@@ -37,7 +37,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { stream, type Message, type StreamEvent, type Usage } from "@moustafa/mj-ai";
+import { stream, type Message, type StreamEvent, type Usage } from "@zahdourmoustafa/mj-ai";
 import { AuthStorage } from "./auth-storage.js";
 import { chunkFile, bm25Rank, rankFiles } from "./code-retrieval.js";
 

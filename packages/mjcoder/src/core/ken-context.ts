@@ -16,7 +16,7 @@
  * they hit the provider prompt cache instead of being re-sent uncached on
  * every `@Ken` question and every autopilot review round.
  */
-import type { Message, ContentPart, ToolResult } from "@moustafa/mj-ai";
+import type { Message, ContentPart, ToolResult } from "@zahdourmoustafa/mj-ai";
 import { matchExpandedCommand, type WorkflowCommandSpec } from "./autopilot-gate.js";
 import { AUTOPILOT_INJECTION_PREAMBLE } from "./autopilot-cycle.js";
 import { collectVerificationEvidence, type VerificationEvidence } from "./verification-evidence.js";

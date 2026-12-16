@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Message, PreparedContext, Usage } from "@moustafa/mj-ai";
+import type { Message, PreparedContext, Usage } from "@zahdourmoustafa/mj-ai";
 import { CacheDiagnostics } from "./cache-diagnostics.js";
 import {
   CACHE_EXPIRY_NOTICE_MIN_TOKENS,

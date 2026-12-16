@@ -8,7 +8,7 @@ import {
   setProviderCatalog,
   type AuthStorage,
   type ModelInfo,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";
 import { atomicWrite } from "./session-storage.js";
 
 /**

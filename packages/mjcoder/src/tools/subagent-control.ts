@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import type { SubAgentManager, SubAgentSnapshot } from "../core/subagent-manager.js";
 import {
   isPlanModeActive,

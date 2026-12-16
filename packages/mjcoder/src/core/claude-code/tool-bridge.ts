@@ -11,7 +11,7 @@ import {
   type AgentOptions,
   type AgentTool,
   type ToolExecuteResult,
-} from "@moustafa/mj-agent";
+} from "@zahdourmoustafa/mj-agent";
 import {
   environmentSecrets,
   redactValue,
@@ -19,7 +19,7 @@ import {
   type RedactionOptions,
   type ToolResult,
   type ToolResultContent,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 import { ZodError, prettifyError } from "zod";
 
 export const CLAUDE_CODE_MCP_SERVER = "mj";

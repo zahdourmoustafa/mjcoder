@@ -1,4 +1,4 @@
-import type { Provider, Usage } from "@moustafa/mj-ai";
+import type { Provider, Usage } from "@zahdourmoustafa/mj-ai";
 
 export interface ToolSessionStats {
   totalCalls: number;

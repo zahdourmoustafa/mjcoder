@@ -19,9 +19,9 @@
 import { describe, it, expect } from "vitest";
 import path from "node:path";
 import { z } from "zod";
-import type { AgentEvent, AgentTool } from "@moustafa/mj-agent";
-import { agentLoop } from "@moustafa/mj-agent";
-import type { Message } from "@moustafa/mj-ai";
+import type { AgentEvent, AgentTool } from "@zahdourmoustafa/mj-agent";
+import { agentLoop } from "@zahdourmoustafa/mj-agent";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import { buildSystemPrompt } from "../system-prompt.js";
 import { DEFAULT_TOOL_NAMES } from "../tools/prompt-hints.js";
 import { AuthStorage } from "./auth-storage.js";

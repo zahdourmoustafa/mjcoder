@@ -1,4 +1,4 @@
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 
 /**
  * Two-tier split of the built-in toolset.

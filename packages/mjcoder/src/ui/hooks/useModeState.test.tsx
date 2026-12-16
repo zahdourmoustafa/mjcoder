@@ -2,8 +2,8 @@ import React, { useRef } from "react";
 import { render } from "ink";
 import { describe, expect, it, vi } from "vitest";
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
-import type { Message, Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
+import type { Message, Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import type { LanguageId } from "../../core/language-detector.js";
 import { useModeState } from "./useModeState.js";
 

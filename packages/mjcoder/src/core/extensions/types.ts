@@ -1,4 +1,4 @@
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import type { EventBus } from "../event-bus.js";
 import type { SettingsManager } from "../settings-manager.js";
 import type { SlashCommand } from "../slash-commands.js";

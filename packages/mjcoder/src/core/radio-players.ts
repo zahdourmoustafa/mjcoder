@@ -1,7 +1,7 @@
 import { execFile } from "node:child_process";
 import { readFileSync, writeFileSync, rmSync, mkdirSync } from "node:fs";
 import path from "node:path";
-import { getAppPaths } from "@moustafa/mj-core";
+import { getAppPaths } from "@zahdourmoustafa/mj-core";
 import { killProcessTree, resolveWindowsTaskkillPath } from "../utils/process.js";
 import { log } from "./logger.js";
 

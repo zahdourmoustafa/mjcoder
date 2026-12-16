@@ -1,4 +1,4 @@
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 
 /**
  * Loop-breaker hook — the mid-loop counterpart to the ideal review.

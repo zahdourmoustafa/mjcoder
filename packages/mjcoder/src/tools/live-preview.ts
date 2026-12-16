@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { openBrowser } from "../utils/open-browser.js";
 
 /** What the app's live preview reports back (app-sidecar/live-preview/manager.ts). */

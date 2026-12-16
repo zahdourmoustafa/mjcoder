@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { resolvePath, rejectSymlink } from "./path-utils.js";
 import { localOperations, type ToolOperations } from "./operations.js";
 import { diffLines } from "diff";
@@ -9,7 +9,7 @@ import { recordWrite, unseenLines, type LineRange, type ReadTracker } from "./re
 import { writeOverflow } from "./overflow.js";
 import { isPlanModeActive } from "../core/runtime-mode.js";
 import { resolveWriteGuard, type WriteGuardSettings } from "../core/workspace-guard.js";
-import { REDACTION_MARKER } from "@moustafa/mj-ai";
+import { REDACTION_MARKER } from "@zahdourmoustafa/mj-ai";
 import { redactionLossError } from "./redaction-guard.js";
 import { classifyConfigPath, configWriteBlockMessage } from "../core/action-threats.js";
 

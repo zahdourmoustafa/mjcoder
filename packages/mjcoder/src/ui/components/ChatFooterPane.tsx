@@ -1,5 +1,5 @@
 import React from "react";
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import type { ContextWindowOptions } from "../../core/model-registry.js";
 import type { ThemeName } from "../theme/theme.js";
 import { Footer } from "./Footer.js";

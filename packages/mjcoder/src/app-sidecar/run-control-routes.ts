@@ -1,5 +1,5 @@
 import type http from "node:http";
-import { resolveFastModeModel, type Provider, type ThinkingLevel } from "@moustafa/mj-ai";
+import { resolveFastModeModel, type Provider, type ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import {
   fetchChatGPTPlanModels,
   findProbedModel,
@@ -7,7 +7,7 @@ import {
   localModelShortName,
   parseLocalModelId,
   requiredKeyLabel,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";
 import { getModel, getAllModels } from "../core/model-registry.js";
 import {
   getNextThinkingLevel,

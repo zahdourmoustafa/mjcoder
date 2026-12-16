@@ -1,5 +1,5 @@
 import fs from "node:fs/promises";
-import { getAppPaths } from "@moustafa/mj-core";
+import { getAppPaths } from "@zahdourmoustafa/mj-core";
 import type { OAuthClientInformationFull, OAuthTokens } from "@modelcontextprotocol/client";
 import { log } from "../logger.js";
 

@@ -4,7 +4,7 @@
 // (line-numbered, and smaller than its JSON); a failure becomes the tool error.
 import { execFile } from "node:child_process";
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { steroidsEnv } from "../core/steroids.js";
 
 const TIMEOUT_MS = 30_000;

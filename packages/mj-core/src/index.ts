@@ -1,4 +1,4 @@
-// @moustafa/mj-core — provider-agnostic, UI-free shared foundation.
+// @zahdourmoustafa/mj-core — provider-agnostic, UI-free shared foundation.
 export * from "./model-registry.js";
 export * from "./openrouter-catalog.js";
 export * from "./opencode-catalog.js";

@@ -10,7 +10,7 @@
 import fs from "node:fs";
 import fsp from "node:fs/promises";
 import path from "node:path";
-import { getAppPaths } from "@moustafa/mj-core";
+import { getAppPaths } from "@zahdourmoustafa/mj-core";
 import { log } from "./logger.js";
 import { retryWindowsReplace } from "./session-storage.js";
 

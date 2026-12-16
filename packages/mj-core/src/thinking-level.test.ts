@@ -7,7 +7,7 @@ import {
   getSupportedThinkingLevels,
   isThinkingLevelSupported,
 } from "./thinking-level.js";
-import type { ThinkingLevel } from "@moustafa/mj-ai";
+import type { ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 
 describe("getLowestThinkingLevel", () => {
   it.each([

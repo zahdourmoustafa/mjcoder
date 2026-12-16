@@ -1,4 +1,4 @@
-// Moved to @moustafa/mj-core.
+// Moved to @zahdourmoustafa/mj-core.
 export {
   CHATGPT_PLAN_BASE_URL,
   CHATGPT_USAGE_URL,
@@ -7,4 +7,4 @@ export {
   refreshChatGPTToken,
   revokeChatGPTSignIn,
   savedChatGPTAccounts,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";

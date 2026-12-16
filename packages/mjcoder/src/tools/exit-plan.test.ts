@@ -2,15 +2,15 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { agentLoop, type AgentEvent, type ToolExecuteResult } from "@moustafa/mj-agent";
-import { stream, StreamResult, type Message, type StreamResponse } from "@moustafa/mj-ai";
+import { agentLoop, type AgentEvent, type ToolExecuteResult } from "@zahdourmoustafa/mj-agent";
+import { stream, StreamResult, type Message, type StreamResponse } from "@zahdourmoustafa/mj-ai";
 import { createExitPlanTool } from "./exit-plan.js";
 import { shouldStartAutopilotCycle } from "../core/autopilot-gate.js";
 import { driveAutopilotCycle } from "../core/autopilot-cycle.js";
 
-vi.mock("@moustafa/mj-ai", async (importOriginal) => {
+vi.mock("@zahdourmoustafa/mj-ai", async (importOriginal) => {
   // eslint-disable-next-line @typescript-eslint/consistent-type-imports
-  const actual = await importOriginal<typeof import("@moustafa/mj-ai")>();
+  const actual = await importOriginal<typeof import("@zahdourmoustafa/mj-ai")>();
   return { ...actual, stream: vi.fn() };
 });
 

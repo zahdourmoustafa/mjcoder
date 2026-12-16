@@ -9,8 +9,8 @@ import type {
   ToolResultContent,
   Usage,
   UserMessage,
-} from "@moustafa/mj-ai";
-import type { AgentEvent, AgentRetryEvent } from "@moustafa/mj-agent";
+} from "@zahdourmoustafa/mj-ai";
+import type { AgentEvent, AgentRetryEvent } from "@zahdourmoustafa/mj-agent";
 import type { SDKMessage, SDKRateLimitInfo, SDKUserMessage } from "@anthropic-ai/claude-agent-sdk";
 import { stripClaudeCodeToolPrefix } from "./tool-bridge.js";
 

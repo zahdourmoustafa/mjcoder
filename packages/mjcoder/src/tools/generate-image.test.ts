@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import os from "node:os";
 import path from "node:path";
 import { mkdtemp, rm, readFile, writeFile, mkdir } from "node:fs/promises";
-import type { StructuredToolResult, ToolContext } from "@moustafa/mj-agent";
+import type { StructuredToolResult, ToolContext } from "@zahdourmoustafa/mj-agent";
 import type { GenerateImageAuth } from "./generate-image.js";
 import { extractToolImagePaths } from "../core/session-history.js";
 

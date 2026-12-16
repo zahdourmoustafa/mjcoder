@@ -4,11 +4,11 @@ import type {
   SDKMessage,
   SDKUserMessage,
 } from "@anthropic-ai/claude-agent-sdk";
-import type * as MjCore from "@moustafa/mj-core";
+import type * as MjCore from "@zahdourmoustafa/mj-core";
 import { describe, expect, it, vi } from "vitest";
 
 // Keep the real ~/.mj install out of these tests: the binary always looks missing.
-vi.mock("@moustafa/mj-core", async (importOriginal) => ({
+vi.mock("@zahdourmoustafa/mj-core", async (importOriginal) => ({
   ...(await importOriginal<typeof MjCore>()),
   resolveClaudeCodeBinary: () => null,
 }));

@@ -1,23 +1,23 @@
-<h1 align="center">@moustafa/mj-agent</h1>
+<h1 align="center">@zahdourmoustafa/mj-agent</h1>
 
 <p align="center">
   <strong>The agent loop: give a model tools, and it works until the job is done.</strong>
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/@moustafa/mj-agent"><img src="https://img.shields.io/npm/v/@moustafa/mj-agent?style=for-the-badge&color=blue" alt="npm version"></a>
-  <a href="https://www.npmjs.com/package/@moustafa/mj-agent"><img src="https://img.shields.io/npm/dm/@moustafa/mj-agent?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
+  <a href="https://www.npmjs.com/package/@zahdourmoustafa/mj-agent"><img src="https://img.shields.io/npm/v/@zahdourmoustafa/mj-agent?style=for-the-badge&color=blue" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/@zahdourmoustafa/mj-agent"><img src="https://img.shields.io/npm/dm/@zahdourmoustafa/mj-agent?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
   <a href="https://github.com/zahdourmoustafa/mjcoder/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
 </p>
 
-mj-agent calls the model, runs the tools it asks for, sends the results back, and repeats until the model stops. It handles retries, cancellation, steering mid-run, and context that grows too long. It works with every provider in [`@moustafa/mj-ai`](https://www.npmjs.com/package/@moustafa/mj-ai).
+mj-agent calls the model, runs the tools it asks for, sends the results back, and repeats until the model stops. It handles retries, cancellation, steering mid-run, and context that grows too long. It works with every provider in [`@zahdourmoustafa/mj-ai`](https://www.npmjs.com/package/@zahdourmoustafa/mj-ai).
 
 It's the loop that runs [MJ Coder](https://github.com/zahdourmoustafa/mjcoder), a desktop coding agent.
 
 ## Install
 
 ```bash
-npm install @moustafa/mj-agent @moustafa/mj-ai zod
+npm install @zahdourmoustafa/mj-agent @zahdourmoustafa/mj-ai zod
 ```
 
 Needs Node.js 24 or newer. Ships ESM and CommonJS builds with TypeScript types.
@@ -25,7 +25,7 @@ Needs Node.js 24 or newer. Ships ESM and CommonJS builds with TypeScript types.
 ## Quick start
 
 ```ts
-import { Agent, type AgentTool } from "@moustafa/mj-agent";
+import { Agent, type AgentTool } from "@zahdourmoustafa/mj-agent";
 import { z } from "zod";
 
 const WeatherParams = z.object({ city: z.string() });
@@ -106,7 +106,7 @@ A tool has a `name`, a `description`, a Zod schema for `parameters` and an `exec
 
 ## Options
 
-Every [`stream()` option from mj-ai](https://www.npmjs.com/package/@moustafa/mj-ai) that makes sense per call (`apiKey`, `baseUrl`, `thinking`, `maxTokens`, `temperature`, `cacheRetention`, `webSearch`, `providerOptions`, `fetch` and so on) is passed through. On top of those:
+Every [`stream()` option from mj-ai](https://www.npmjs.com/package/@zahdourmoustafa/mj-ai) that makes sense per call (`apiKey`, `baseUrl`, `thinking`, `maxTokens`, `temperature`, `cacheRetention`, `webSearch`, `providerOptions`, `fetch` and so on) is passed through. On top of those:
 
 | Option                  | Type                                   | What it does                                                                                                                  |
 | ----------------------- | -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
@@ -130,10 +130,10 @@ The full list is the `AgentOptions` type.
 
 | Package                                                                | What it does                                                      |
 | ---------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [@moustafa/mj-ai](https://www.npmjs.com/package/@moustafa/mj-ai)     | One streaming API for every provider                              |
-| **@moustafa/mj-agent**                                                | The agent loop (this package)                                     |
-| [@moustafa/mj-core](https://www.npmjs.com/package/@moustafa/mj-core) | Model list, sign-in and stored credentials, local model discovery |
-| [@moustafa/mjcoder](https://www.npmjs.com/package/@moustafa/mjcoder) | The MJ Coder coding agent: CLI, tools and sessions                |
+| [@zahdourmoustafa/mj-ai](https://www.npmjs.com/package/@zahdourmoustafa/mj-ai)     | One streaming API for every provider                              |
+| **@zahdourmoustafa/mj-agent**                                                | The agent loop (this package)                                     |
+| [@zahdourmoustafa/mj-core](https://www.npmjs.com/package/@zahdourmoustafa/mj-core) | Model list, sign-in and stored credentials, local model discovery |
+| [@zahdourmoustafa/mjcoder](https://www.npmjs.com/package/@zahdourmoustafa/mjcoder) | The MJ Coder coding agent: CLI, tools and sessions                |
 
 Source, issues and the desktop app: [github.com/zahdourmoustafa/mjcoder](https://github.com/zahdourmoustafa/mjcoder).
 

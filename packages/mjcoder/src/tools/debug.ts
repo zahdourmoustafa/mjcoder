@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { NodeDebugSession, type StopState } from "../core/node-debugger.js";
 import { isPlanModeActive, planModeRestriction } from "../core/runtime-mode.js";
 import type { SandboxPolicy } from "../core/sandbox.js";

@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { z } from "zod";
-import { MJAIError, ProviderError, ResponseStalledError, formatChatError } from "@moustafa/mj-ai";
+import { MJAIError, ProviderError, ResponseStalledError, formatChatError } from "@zahdourmoustafa/mj-ai";
 import {
   agentLoop,
   setStreamDiagnostic,
@@ -15,17 +15,17 @@ import {
   serverResetDelayMs,
 } from "./agent-loop.js";
 import type { AgentEvent, AgentResult, AgentTool, TransformContextOptions } from "./types.js";
-import type { Message, StreamOptions, ToolResult, Usage } from "@moustafa/mj-ai";
+import type { Message, StreamOptions, ToolResult, Usage } from "@zahdourmoustafa/mj-ai";
 
 // ── Mock stream ────────────────────────────────────────────
 
-vi.mock("@moustafa/mj-ai", async (importOriginal) => {
+vi.mock("@zahdourmoustafa/mj-ai", async (importOriginal) => {
   // eslint-disable-next-line @typescript-eslint/consistent-type-imports
-  const mod = await importOriginal<typeof import("@moustafa/mj-ai")>();
+  const mod = await importOriginal<typeof import("@zahdourmoustafa/mj-ai")>();
   return { ...mod, stream: vi.fn() };
 });
 
-import { stream } from "@moustafa/mj-ai";
+import { stream } from "@zahdourmoustafa/mj-ai";
 const mockStream = vi.mocked(stream);
 const emptyParams = z.object({});
 

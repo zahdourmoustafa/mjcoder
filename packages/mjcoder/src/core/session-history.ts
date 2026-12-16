@@ -1,4 +1,4 @@
-import type { Message, MessageProvenance } from "@moustafa/mj-ai";
+import type { Message, MessageProvenance } from "@zahdourmoustafa/mj-ai";
 import type { CompactionAnchorRemap } from "./compaction/compactor.js";
 import type {
   AutopilotMarkerPayload,

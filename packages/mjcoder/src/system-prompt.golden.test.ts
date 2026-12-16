@@ -26,7 +26,7 @@ import { CORE_TOOL_NAMES, DEFERRED_TOOL_NAMES, partitionToolsByTier } from "./to
  * tool description, or a tool's parameter schema fails this test until the
  * golden is regenerated on purpose:
  *
- *     UPDATE_GOLDEN=1 pnpm --filter @moustafa/mjcoder test -- system-prompt.golden
+ *     UPDATE_GOLDEN=1 pnpm --filter @zahdourmoustafa/mjcoder test -- system-prompt.golden
  *
  * Regenerating is one command and always legitimate — the point is that it is a
  * DELIBERATE act that shows up in the diff of the commit that caused it.
@@ -200,7 +200,7 @@ describe("cached prompt prefix golden", () => {
     const golden = await fs.readFile(GOLDEN_PATH, "utf8").catch(() => null);
     expect(
       golden,
-      `No golden prefix on disk. Create it with:\n  UPDATE_GOLDEN=1 pnpm --filter @moustafa/mjcoder test -- system-prompt.golden`,
+      `No golden prefix on disk. Create it with:\n  UPDATE_GOLDEN=1 pnpm --filter @zahdourmoustafa/mjcoder test -- system-prompt.golden`,
     ).not.toBeNull();
 
     const expected = golden!.replace(/\r\n/g, "\n");
@@ -217,7 +217,7 @@ describe("cached prompt prefix golden", () => {
           "",
           "If this change was intended, regenerate the golden so it lands in the",
           "same commit and gets reviewed:",
-          "  UPDATE_GOLDEN=1 pnpm --filter @moustafa/mjcoder test -- system-prompt.golden",
+          "  UPDATE_GOLDEN=1 pnpm --filter @zahdourmoustafa/mjcoder test -- system-prompt.golden",
           "",
         ].join("\n"),
       );

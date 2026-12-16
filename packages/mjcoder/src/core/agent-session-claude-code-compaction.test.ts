@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import type * as CompactorModule from "./compaction/compactor.js";
 import type * as CompleteModule from "./claude-code/complete.js";
 import type * as LiveSessionModule from "./claude-code/live-session.js";

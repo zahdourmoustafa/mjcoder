@@ -18,14 +18,14 @@ import type { ProgressManager } from "./progress-manager.js";
 import type { TrophyManager } from "./trophy-manager.js";
 import type { ShellRunner } from "./shell-runs.js";
 import type { HfPullState, SseClient, WorkspaceMode } from "./session-types.js";
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 import type {
   AppPaths,
   AuthStorage,
   LocalEndpointKind,
   LocalEndpointProbe,
   OAuthLoginCallbacks,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";
 
 /** Closure state of one `createSession` context that the per-session route
  *  handlers read and write. Built in `createSession`; `let` bindings are

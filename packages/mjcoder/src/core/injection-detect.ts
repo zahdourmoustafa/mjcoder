@@ -16,7 +16,7 @@
  * "system prompt") do not hit.
  */
 
-import type { ToolResultContent } from "@moustafa/mj-ai";
+import type { ToolResultContent } from "@zahdourmoustafa/mj-ai";
 
 export interface InjectionHit {
   /** Short human label, e.g. "instruction override, base64-encoded". */

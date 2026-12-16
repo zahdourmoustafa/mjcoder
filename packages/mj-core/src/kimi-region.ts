@@ -1,4 +1,4 @@
-import { MJ_CODER_USER_AGENT } from "@moustafa/mj-ai";
+import { MJ_CODER_USER_AGENT } from "@zahdourmoustafa/mj-ai";
 
 /**
  * Kimi Code plan keys come from the Kimi Code Console and work on the host

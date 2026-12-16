@@ -53,7 +53,7 @@ correctly skipped (they don't exist on the build machine).
 ## Build & verify locally
 
 ```bash
-pnpm --filter @moustafa/mjcoder build      # produce dist/app-sidecar.js
+pnpm --filter @zahdourmoustafa/mjcoder build      # produce dist/app-sidecar.js
 pnpm --filter mj-app stage:node             # download + stage the Node runtime
 pnpm --filter mj-app bundle:sidecar         # esbuild bundle + copy externals
 node mj-app/scripts/smoke-sidecar.mjs       # boot bundled node + sidecar, hit /state

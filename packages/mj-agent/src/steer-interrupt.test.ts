@@ -1,17 +1,17 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { z } from "zod";
-import type { Message, StreamEvent, StreamOptions, StreamResponse } from "@moustafa/mj-ai";
+import type { Message, StreamEvent, StreamOptions, StreamResponse } from "@zahdourmoustafa/mj-ai";
 import { agentLoop, STEER_INTERRUPTED_TEXT } from "./agent-loop.js";
 import { Agent } from "./agent.js";
 import type { AgentEvent, AgentOptions, AgentResult, AgentTool } from "./types.js";
 
-vi.mock("@moustafa/mj-ai", async (importOriginal) => {
+vi.mock("@zahdourmoustafa/mj-ai", async (importOriginal) => {
   // eslint-disable-next-line @typescript-eslint/consistent-type-imports
-  const mod = await importOriginal<typeof import("@moustafa/mj-ai")>();
+  const mod = await importOriginal<typeof import("@zahdourmoustafa/mj-ai")>();
   return { ...mod, stream: vi.fn() };
 });
 
-import { stream } from "@moustafa/mj-ai";
+import { stream } from "@zahdourmoustafa/mj-ai";
 const mockStream = vi.mocked(stream);
 
 interface ScriptedAttempt {

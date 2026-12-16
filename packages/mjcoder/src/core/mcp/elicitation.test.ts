@@ -4,7 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import type { ElicitResult } from "@modelcontextprotocol/client";
-import type { AgentTool, ToolContext } from "@moustafa/mj-agent";
+import type { AgentTool, ToolContext } from "@zahdourmoustafa/mj-agent";
 import { MCPClientManager, type MCPElicitHandler } from "./client.js";
 import { createElicitationBridge, type ElicitationPrompt } from "./elicitation-bridge.js";
 import { McpCatalogCache } from "./catalog-cache.js";

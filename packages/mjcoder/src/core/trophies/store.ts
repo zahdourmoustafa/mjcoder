@@ -5,7 +5,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
-import { getAppPaths, withFileLock } from "@moustafa/mj-core";
+import { getAppPaths, withFileLock } from "@zahdourmoustafa/mj-core";
 import { TROPHY_COUNTERS, TROPHY_SETS, type TrophyFile } from "./types.js";
 
 const factsSchema = z.object({

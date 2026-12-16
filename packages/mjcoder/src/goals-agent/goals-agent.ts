@@ -1,4 +1,4 @@
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { AgentSession, type AgentSessionOptions } from "../core/agent-session.js";
 import {
   GOAL_HOLD_OPTION,

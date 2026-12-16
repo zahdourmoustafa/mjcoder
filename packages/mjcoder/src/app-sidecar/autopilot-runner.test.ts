@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import { createAutopilotRunner, type AutopilotRunnerContext } from "./autopilot-runner.js";
 import type { AskUserPrompt } from "../core/ask-user.js";
 

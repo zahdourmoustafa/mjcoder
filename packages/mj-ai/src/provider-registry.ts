@@ -40,7 +40,7 @@ class ProviderRegistryImpl {
    * Register a provider. Overwrites any existing provider with the same name.
    *
    * ```ts
-   * import { providerRegistry } from "@moustafa/mj-ai";
+   * import { providerRegistry } from "@zahdourmoustafa/mj-ai";
    *
    * providerRegistry.register("deepseek", {
    *   stream: (options) => streamOpenAI({ ...options, baseUrl: "https://api.deepseek.com/v1" }),

@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { AgentTool, StructuredToolResult, ToolContext } from "@moustafa/mj-agent";
+import type { AgentTool, StructuredToolResult, ToolContext } from "@zahdourmoustafa/mj-agent";
 import { downscaleForPreview, shrinkToFit } from "../utils/image.js";
 import { BROWSER_API_NAMES, createBrowserApi, type Screenshot } from "./browser-api.js";
 import { runBrowserScript } from "./browser-sandbox.js";

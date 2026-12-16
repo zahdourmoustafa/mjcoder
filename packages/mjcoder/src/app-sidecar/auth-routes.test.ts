@@ -1,9 +1,9 @@
 import { Readable } from "node:stream";
 import type http from "node:http";
 import { describe, expect, it, vi } from "vitest";
-import type * as MjCore from "@moustafa/mj-core";
+import type * as MjCore from "@zahdourmoustafa/mj-core";
 import type { OAuthLoginCallbacks } from "../core/oauth/types.js";
-import * as MjCoreActual from "@moustafa/mj-core";
+import * as MjCoreActual from "@zahdourmoustafa/mj-core";
 import { handleAuthRoutes } from "./auth-routes.js";
 import type { SessionRouteContext } from "./route-context.js";
 
@@ -12,8 +12,8 @@ const signOut = vi.hoisted(() => vi.fn());
 const loginChatGPT = vi.hoisted(() => vi.fn());
 const revokeChatGPTSignIn = vi.hoisted(() => vi.fn());
 vi.mock("../core/oauth/openai.js", () => ({ loginChatGPT, revokeChatGPTSignIn }));
-vi.mock("@moustafa/mj-core", async () => {
-  const actual = await vi.importActual<typeof MjCore>("@moustafa/mj-core");
+vi.mock("@zahdourmoustafa/mj-core", async () => {
+  const actual = await vi.importActual<typeof MjCore>("@zahdourmoustafa/mj-core");
   return { ...actual, signInWithClaudeCode: signIn, signOutOfClaudeCode: signOut };
 });
 

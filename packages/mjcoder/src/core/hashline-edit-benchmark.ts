@@ -36,7 +36,7 @@
  *   MJ_HL_REPEAT                   (runs per task, default 1 — raise to average noise)
  */
 
-import { stream, type Message, type StreamEvent, type Usage } from "@moustafa/mj-ai";
+import { stream, type Message, type StreamEvent, type Usage } from "@zahdourmoustafa/mj-ai";
 import { AuthStorage } from "./auth-storage.js";
 import { anchorFile, type AnchoredFile } from "./hashline.js";
 import {

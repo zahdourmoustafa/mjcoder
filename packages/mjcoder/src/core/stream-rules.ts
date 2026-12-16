@@ -26,7 +26,7 @@
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
-import type { StreamRule, StreamRuleScope } from "@moustafa/mj-agent";
+import type { StreamRule, StreamRuleScope } from "@zahdourmoustafa/mj-agent";
 import { parseFrontmatter } from "./frontmatter.js";
 import { log } from "./logger.js";
 

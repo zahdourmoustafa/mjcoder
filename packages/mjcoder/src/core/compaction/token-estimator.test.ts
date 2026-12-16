@@ -9,7 +9,7 @@ import {
   getCalibratedRatio,
   measureConversationChars,
 } from "./token-estimator.js";
-import type { Message, Usage } from "@moustafa/mj-ai";
+import type { Message, Usage } from "@zahdourmoustafa/mj-ai";
 
 // Use a known model so the chars-per-token ratio is deterministic in tests.
 // "claude-sonnet-5" → ratio = 3.2

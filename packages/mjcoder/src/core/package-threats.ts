@@ -16,7 +16,7 @@
  */
 import { createHash } from "node:crypto";
 import fsp from "node:fs/promises";
-import { getAppPaths } from "@moustafa/mj-core";
+import { getAppPaths } from "@zahdourmoustafa/mj-core";
 import path from "node:path";
 import { log } from "./logger.js";
 import { POPULAR_NPM_PACKAGES, POPULAR_PYPI_PACKAGES } from "./shell-threats-popular-packages.js";

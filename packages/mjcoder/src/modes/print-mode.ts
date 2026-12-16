@@ -1,9 +1,9 @@
 import { AgentSession, type AgentSessionOptions } from "../core/agent-session.js";
-import { isAbortError } from "@moustafa/mj-agent";
+import { isAbortError } from "@zahdourmoustafa/mj-agent";
 import { formatUserError } from "../utils/error-handler.js";
 import { initLogger, log, attachToEventBus, closeLogger } from "../core/logger.js";
 import { getAppPaths } from "../config.js";
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 
 export interface PrintModeOptions {
   message: string;

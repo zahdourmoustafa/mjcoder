@@ -1,6 +1,6 @@
 import { parseArgs } from "node:util";
 import { runJsonMode } from "../modes/json-mode.js";
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 import { parseThinkingLevel } from "../cli/thinking-arg.js";
 
 /**

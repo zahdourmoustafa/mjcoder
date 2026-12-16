@@ -1,4 +1,4 @@
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { clampToBytes, CONTEXT_LIMITS, type ContextLimits } from "../context-limits.js";
 
 /** Clamp a tool's description to the MCP description budget (eager or deferred). */

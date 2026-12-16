@@ -17,12 +17,12 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { createHash, randomUUID } from "node:crypto";
-import { environmentSecrets, formatChatError, redactValue } from "@moustafa/mj-ai";
+import { environmentSecrets, formatChatError, redactValue } from "@zahdourmoustafa/mj-ai";
 import type { AddressInfo } from "node:net";
 import { createAppErrorPayload } from "./app-error.js";
 import { runSubagentWorkerMode } from "./modes/subagent-worker-mode.js";
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
-import { setStreamDiagnostic } from "@moustafa/mj-agent";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
+import { setStreamDiagnostic } from "@zahdourmoustafa/mj-agent";
 import { streamDiagLevel } from "./core/stream-diag-level.js";
 import { AgentSession } from "./core/agent-session.js";
 import { RunLifecycle } from "./core/run-lifecycle.js";
@@ -70,7 +70,7 @@ import {
   toModelInfo as localModelInfo,
   type LocalEndpoint,
   type LocalEndpointProbe,
-} from "@moustafa/mj-core";
+} from "@zahdourmoustafa/mj-core";
 import {
   listAllEndpoints,
   listCustomEndpoints,

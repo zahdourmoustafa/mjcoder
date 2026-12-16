@@ -2,9 +2,9 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { Message } from "@moustafa/mj-ai";
-import type * as MjAgentModule from "@moustafa/mj-agent";
-import type * as MjCoreModule from "@moustafa/mj-core";
+import type { Message } from "@zahdourmoustafa/mj-ai";
+import type * as MjAgentModule from "@zahdourmoustafa/mj-agent";
+import type * as MjCoreModule from "@zahdourmoustafa/mj-core";
 import type * as McpModule from "./mcp/index.js";
 import type * as LiveSessionModule from "./claude-code/live-session.js";
 import type * as LoggerModule from "./logger.js";
@@ -22,12 +22,12 @@ vi.mock("./logger.js", async () => {
   return { ...actual, log: logMock };
 });
 
-vi.mock("@moustafa/mj-agent", async () => {
-  const actual = await vi.importActual<typeof MjAgentModule>("@moustafa/mj-agent");
+vi.mock("@zahdourmoustafa/mj-agent", async () => {
+  const actual = await vi.importActual<typeof MjAgentModule>("@zahdourmoustafa/mj-agent");
   return { ...actual, agentLoop: agentLoopMock };
 });
-vi.mock("@moustafa/mj-core", async () => {
-  const actual = await vi.importActual<typeof MjCoreModule>("@moustafa/mj-core");
+vi.mock("@zahdourmoustafa/mj-core", async () => {
+  const actual = await vi.importActual<typeof MjCoreModule>("@zahdourmoustafa/mj-core");
   return { ...actual, resolveClaudeCodeBinary: () => "/fake/claude" };
 });
 vi.mock("./claude-code/live-session.js", async () => {

@@ -32,7 +32,7 @@ import { randomUUID } from "node:crypto";
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { sliceHead } from "@moustafa/mj-ai";
+import { sliceHead } from "@zahdourmoustafa/mj-ai";
 import { resolveShell, type ResolveShellOpts, type ShellResolution } from "./shell.js";
 import { killProcessTree, listDescendantPids, signalDescendants } from "../utils/process.js";
 

@@ -8,7 +8,7 @@ import type {
   ToolResultContent,
   Usage,
   StreamOptions,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 import type { StreamRulesConfig } from "./stream-rules.js";
 
 // ── Tool Results ────────────────────────────────────────────

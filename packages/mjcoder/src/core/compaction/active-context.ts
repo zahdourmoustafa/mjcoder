@@ -1,4 +1,4 @@
-import type { Message, Usage } from "@moustafa/mj-ai";
+import type { Message, Usage } from "@zahdourmoustafa/mj-ai";
 import { estimateConversationTokens } from "./token-estimator.js";
 
 export interface ActiveContextOptions {

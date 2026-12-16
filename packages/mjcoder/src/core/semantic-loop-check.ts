@@ -1,4 +1,4 @@
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 
 /**
  * Semantic (LLM-judged) loop detection — the layer between the deterministic

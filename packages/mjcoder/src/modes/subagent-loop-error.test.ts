@@ -4,8 +4,8 @@ import os from "node:os";
 import path from "node:path";
 import { PassThrough } from "node:stream";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { MJAIError, type Message } from "@moustafa/mj-ai";
-import type * as MjAgentModule from "@moustafa/mj-agent";
+import { MJAIError, type Message } from "@zahdourmoustafa/mj-ai";
+import type * as MjAgentModule from "@zahdourmoustafa/mj-agent";
 import type * as McpModule from "../core/mcp/index.js";
 import { useFakeHome } from "../test-support/fake-home.js";
 
@@ -22,8 +22,8 @@ import { useFakeHome } from "../test-support/fake-home.js";
 
 const agentLoopMock = vi.hoisted(() => vi.fn());
 
-vi.mock("@moustafa/mj-agent", async () => {
-  const actual = await vi.importActual<typeof MjAgentModule>("@moustafa/mj-agent");
+vi.mock("@zahdourmoustafa/mj-agent", async () => {
+  const actual = await vi.importActual<typeof MjAgentModule>("@zahdourmoustafa/mj-agent");
   return { ...actual, agentLoop: agentLoopMock };
 });
 

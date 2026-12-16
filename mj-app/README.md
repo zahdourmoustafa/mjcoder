@@ -11,12 +11,12 @@ thing we ship. The CLI is the same engine without the face.
 
 ```bash
 pnpm install                              # from the repo root
-pnpm --filter @moustafa/mjcoder build    # build the sidecar first
+pnpm --filter @zahdourmoustafa/mjcoder build    # build the sidecar first
 pnpm --filter mj-app tauri dev
 ```
 
 Webview edits hot-reload through Vite. **Restart the app** after Rust or sidecar changes,
-and rebuild `@moustafa/mjcoder` any time you touch `packages/mjcoder/src/app-sidecar.ts`.
+and rebuild `@zahdourmoustafa/mjcoder` any time you touch `packages/mjcoder/src/app-sidecar.ts`.
 
 ```bash
 pnpm --filter mj-app check    # tsc --noEmit

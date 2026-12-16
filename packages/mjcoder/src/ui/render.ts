@@ -1,9 +1,9 @@
 import React from "react";
 import wrapAnsi from "wrap-ansi";
-import { log } from "@moustafa/mj-core";
+import { log } from "@zahdourmoustafa/mj-core";
 import { render, type Instance as InkInstance } from "ink";
-import type { Message, Provider, ThinkingLevel } from "@moustafa/mj-ai";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { Message, Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import type { ProcessManager } from "../core/process-manager.js";
 import type { SubAgentManager } from "../core/subagent-manager.js";
 import type { MCPClientManager } from "../core/mcp/index.js";

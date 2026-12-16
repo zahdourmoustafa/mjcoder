@@ -1,4 +1,4 @@
-import type { CacheRetention } from "@moustafa/mj-ai";
+import type { CacheRetention } from "@zahdourmoustafa/mj-ai";
 
 /**
  * Cold-prompt-cache detection (mirrors langchain-ai/deepagents#6477's

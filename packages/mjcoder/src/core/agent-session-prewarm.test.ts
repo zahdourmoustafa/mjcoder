@@ -7,7 +7,7 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type * as MjAgentModule from "@moustafa/mj-agent";
+import type * as MjAgentModule from "@zahdourmoustafa/mj-agent";
 import type * as McpModule from "./mcp/index.js";
 import { useFakeHome } from "../test-support/fake-home.js";
 import { stablePrefixEnd } from "./compaction/tool-result-pruner.js";
@@ -17,17 +17,17 @@ import {
   type Message,
   type StreamEvent,
   type StreamResponse,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 
-vi.mock("@moustafa/mj-ai", async (importOriginal) => ({
+vi.mock("@zahdourmoustafa/mj-ai", async (importOriginal) => ({
   ...(await importOriginal<Record<string, unknown>>()),
   stream: vi.fn(),
 }));
 
 const agentLoopMock = vi.hoisted(() => vi.fn());
 
-vi.mock("@moustafa/mj-agent", async () => {
-  const actual = await vi.importActual<typeof MjAgentModule>("@moustafa/mj-agent");
+vi.mock("@zahdourmoustafa/mj-agent", async () => {
+  const actual = await vi.importActual<typeof MjAgentModule>("@zahdourmoustafa/mj-agent");
   return { ...actual, agentLoop: agentLoopMock };
 });
 

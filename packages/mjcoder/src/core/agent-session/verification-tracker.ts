@@ -1,4 +1,4 @@
-import type { AgentToolCallEndEvent, AgentToolCallStartEvent } from "@moustafa/mj-agent";
+import type { AgentToolCallEndEvent, AgentToolCallStartEvent } from "@zahdourmoustafa/mj-agent";
 import { autoBackgroundedId } from "../../tools/bash.js";
 import { editTargetPaths } from "../../tools/edit-targets.js";
 import type { BackgroundProcess } from "../process-manager.js";

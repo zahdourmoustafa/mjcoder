@@ -1,4 +1,4 @@
-import type { StreamEvent, StreamResponse, Usage } from "@moustafa/mj-ai";
+import type { StreamEvent, StreamResponse, Usage } from "@zahdourmoustafa/mj-ai";
 
 /**
  * Hedged first event for provider streams.

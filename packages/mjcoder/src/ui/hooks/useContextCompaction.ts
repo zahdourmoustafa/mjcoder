@@ -5,8 +5,8 @@ import {
   type MutableRefObject,
   type SetStateAction,
 } from "react";
-import type { Message, Provider, Usage } from "@moustafa/mj-ai";
-import type { TransformContextOptions } from "@moustafa/mj-agent";
+import type { Message, Provider, Usage } from "@zahdourmoustafa/mj-ai";
+import type { TransformContextOptions } from "@zahdourmoustafa/mj-agent";
 import { compact, shouldCompact } from "../../core/compaction/compactor.js";
 import { calculateActiveContextTokens } from "../../core/compaction/active-context.js";
 import {

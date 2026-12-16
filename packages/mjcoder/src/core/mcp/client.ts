@@ -12,7 +12,7 @@ import {
   UnauthorizedError,
 } from "@modelcontextprotocol/client";
 import type { ElicitRequest, ElicitResult } from "@modelcontextprotocol/client";
-import type { AgentTool, ToolContext, ToolExecuteResult } from "@moustafa/mj-agent";
+import type { AgentTool, ToolContext, ToolExecuteResult } from "@zahdourmoustafa/mj-agent";
 import { z } from "zod";
 import http from "node:http";
 import os from "node:os";

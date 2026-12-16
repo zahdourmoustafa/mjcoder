@@ -3,7 +3,7 @@
  * plain interactive run). Past it the tool stops blocking: the agent proceeds
  * on its best guess while the question stays answerable in the app.
  */
-import type { ImageContent, TextContent, ToolResultContent, VideoContent } from "@moustafa/mj-ai";
+import type { ImageContent, TextContent, ToolResultContent, VideoContent } from "@zahdourmoustafa/mj-ai";
 
 export const ASK_USER_INTERACTIVE_DEADLINE_MS = 5 * 60_000;
 

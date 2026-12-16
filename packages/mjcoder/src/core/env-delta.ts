@@ -1,4 +1,4 @@
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import { renderLanguageGuidance, type SystemPromptEnvironment } from "../system-prompt.js";
 import type { LanguageId } from "./language-detector.js";
 

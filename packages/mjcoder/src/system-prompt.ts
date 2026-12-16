@@ -17,7 +17,7 @@ import { resolveShell } from "./core/shell.js";
 import { detectVerifyCommands, renderVerifySection } from "./core/verify-commands.js";
 import { detectPlatformClis, renderPlatformClisSection } from "./core/platform-clis.js";
 import { extractPlanSteps } from "./utils/plan-steps.js";
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 
 // One instruction file per directory, first match wins (Codex-style selection).
 // AGENTS.override.md lets a user shadow a checked-in AGENTS.md locally.

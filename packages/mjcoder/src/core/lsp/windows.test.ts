@@ -7,7 +7,7 @@ import { pathToFileURL } from "node:url";
 
 import { spawnSync } from "node:child_process";
 
-import { closeLogger, openLog } from "@moustafa/mj-core";
+import { closeLogger, openLog } from "@zahdourmoustafa/mj-core";
 
 import { LspManager } from "./manager.js";
 import { removeWhenReleased } from "./test-support.js";

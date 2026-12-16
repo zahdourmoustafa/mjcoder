@@ -1,6 +1,6 @@
 import type http from "node:http";
 import { isValidHfRepoId } from "../hf-pull.js";
-import { parseLocalModelId } from "@moustafa/mj-core";
+import { parseLocalModelId } from "@zahdourmoustafa/mj-core";
 import {
   LocalEndpointError,
   addCustomEndpoint,

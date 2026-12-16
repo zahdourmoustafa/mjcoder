@@ -1,5 +1,5 @@
 {
-  "name": "@moustafa/mj-core",
+  "name": "@zahdourmoustafa/mj-core",
   "version": "6.1.0",
   "type": "module",
   "description": "Model registry, sign-in and stored credentials, and local model discovery for apps built on mj-ai. No UI, no agent loop.",
@@ -55,7 +55,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@moustafa/mj-ai": "workspace:*"
+    "@zahdourmoustafa/mj-ai": "workspace:*"
   },
   "optionalDependencies": {
     "@huggingface/transformers": "4.3.2",

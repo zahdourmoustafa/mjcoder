@@ -24,9 +24,9 @@ import readline from "node:readline";
 import path from "node:path";
 import { readFileSync, statSync } from "node:fs";
 import { rm } from "node:fs/promises";
-import type { Message, MessageProvenance, Provider, ThinkingLevel } from "@moustafa/mj-ai";
-import { isAbortError, type ToolExecuteResult } from "@moustafa/mj-agent";
-import { getAllModels, getAppPaths, getMaxThinkingLevel, getModel } from "@moustafa/mj-core";
+import type { Message, MessageProvenance, Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
+import { isAbortError, type ToolExecuteResult } from "@zahdourmoustafa/mj-agent";
+import { getAllModels, getAppPaths, getMaxThinkingLevel, getModel } from "@zahdourmoustafa/mj-core";
 import { AgentSession, type SessionAttachment } from "../core/agent-session.js";
 import type { ChildModelPick, SubAgentSnapshot } from "../core/subagent-manager.js";
 import {
@@ -102,7 +102,7 @@ import {
 import { readChecklistSnapshot } from "../core/checklist-snapshot.js";
 import { CHECKLIST_FILE } from "../core/checklist-items.js";
 import { loadAutopilot, saveAutopilot } from "../app-sidecar/app-settings.js";
-import { formatErrorForDisplay } from "@moustafa/mj-ai";
+import { formatErrorForDisplay } from "@zahdourmoustafa/mj-ai";
 import { buildKenAutopilotContext, buildKenAutopilotPlanContext } from "../core/ken-context.js";
 import { parseAutopilotVerdict, type AutopilotVerdict } from "../core/autopilot-verdict.js";
 import {

@@ -1,5 +1,5 @@
-import type { AgentTool, ToolExecuteResult } from "@moustafa/mj-agent";
-import type { Provider, ThinkingLevel, ToolCall, ToolResult } from "@moustafa/mj-ai";
+import type { AgentTool, ToolExecuteResult } from "@zahdourmoustafa/mj-agent";
+import type { Provider, ThinkingLevel, ToolCall, ToolResult } from "@zahdourmoustafa/mj-ai";
 import type { ContextLimits } from "../core/context-limits.js";
 import {
   SubAgentManager,

@@ -22,7 +22,7 @@ import {
   type StreamOptions,
   type StreamEvent,
   type StreamResponse,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 import { z } from "zod";
 
 // ── Mock Provider Config ────────────────────────────────────

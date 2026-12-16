@@ -1,12 +1,12 @@
-<h1 align="center">@moustafa/mj-ai</h1>
+<h1 align="center">@zahdourmoustafa/mj-ai</h1>
 
 <p align="center">
   <strong>One <code>stream()</code> call for 12 LLM providers and your local models.</strong>
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/@moustafa/mj-ai"><img src="https://img.shields.io/npm/v/@moustafa/mj-ai?style=for-the-badge&color=blue" alt="npm version"></a>
-  <a href="https://www.npmjs.com/package/@moustafa/mj-ai"><img src="https://img.shields.io/npm/dm/@moustafa/mj-ai?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
+  <a href="https://www.npmjs.com/package/@zahdourmoustafa/mj-ai"><img src="https://img.shields.io/npm/v/@zahdourmoustafa/mj-ai?style=for-the-badge&color=blue" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/@zahdourmoustafa/mj-ai"><img src="https://img.shields.io/npm/dm/@zahdourmoustafa/mj-ai?style=for-the-badge&color=2ecc71" alt="npm downloads per month"></a>
   <a href="https://github.com/zahdourmoustafa/mjcoder/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
 </p>
 
@@ -17,7 +17,7 @@ It's the provider layer under [MJ Coder](https://github.com/zahdourmoustafa/mjco
 ## Install
 
 ```bash
-npm install @moustafa/mj-ai zod
+npm install @zahdourmoustafa/mj-ai zod
 ```
 
 Needs Node.js 24 or newer. Ships ESM and CommonJS builds with TypeScript types.
@@ -25,7 +25,7 @@ Needs Node.js 24 or newer. Ships ESM and CommonJS builds with TypeScript types.
 ## Quick start
 
 ```ts
-import { stream } from "@moustafa/mj-ai";
+import { stream } from "@zahdourmoustafa/mj-ai";
 
 const result = stream({
   provider: "anthropic",
@@ -50,7 +50,7 @@ const { message, stopReason, usage } = await result;
 Tool parameters are [Zod](https://zod.dev) schemas. mj-ai converts them to each provider's JSON Schema format for you.
 
 ```ts
-import { stream, type Tool } from "@moustafa/mj-ai";
+import { stream, type Tool } from "@zahdourmoustafa/mj-ai";
 import { z } from "zod";
 
 const getWeather: Tool = {
@@ -72,7 +72,7 @@ for await (const event of result) {
 }
 ```
 
-mj-ai makes one model call. To run the tools and send results back until the model is done, use [`@moustafa/mj-agent`](https://www.npmjs.com/package/@moustafa/mj-agent).
+mj-ai makes one model call. To run the tools and send results back until the model is done, use [`@zahdourmoustafa/mj-agent`](https://www.npmjs.com/package/@zahdourmoustafa/mj-agent).
 
 ## Providers
 
@@ -94,7 +94,7 @@ mj-ai makes one model call. To run the tools and send results back until the mod
 | `opencode`    | Kimi K3, GLM-5.3, GLM-5.3-Flash                                 | OpenCode pay-as-you-go, Chat Completions models only. Ids are `opencode/<id>`             |
 | `local`       | Whatever your server runs                                       | Ollama, LM Studio, llama.cpp, vLLM or any OpenAI-compatible server. `baseUrl` is required |
 
-"Built-in models" are the ones MJ Coder lists (from [`@moustafa/mj-core`](https://www.npmjs.com/package/@moustafa/mj-core)). `model` is passed straight to the provider, so any model id the provider accepts works. Every default endpoint can be changed with `baseUrl`, and `providerRegistry.register()` adds your own provider.
+"Built-in models" are the ones MJ Coder lists (from [`@zahdourmoustafa/mj-core`](https://www.npmjs.com/package/@zahdourmoustafa/mj-core)). `model` is passed straight to the provider, so any model id the provider accepts works. Every default endpoint can be changed with `baseUrl`, and `providerRegistry.register()` adds your own provider.
 
 ## Stream events
 
@@ -143,7 +143,7 @@ The full list, including less common transport settings, is the `StreamOptions` 
 `providerOptions` is merged into the JSON body of `stream()`, `embed()` and `rerank()` requests. It only adds fields mj-ai hasn't set itself. Core fields (`model`, `messages`, `input`, `query`, `documents`, `stream`, `tools`, `system`, `contents`, `requests`, `dimensions`, `encoding_format`, `top_n`) can't be set this way. The main use is OpenRouter's [provider routing](https://openrouter.ai/docs/features/provider-routing):
 
 ```ts
-import { stream, type OpenRouterProviderPreferences } from "@moustafa/mj-ai";
+import { stream, type OpenRouterProviderPreferences } from "@zahdourmoustafa/mj-ai";
 
 const result = stream({
   provider: "openrouter",
@@ -169,14 +169,14 @@ const result = stream({
 
 Provider error bodies are trimmed to their message, redacted and truncated, so API keys never end up in an error. `formatError(err)` turns any of these into a plain-English `headline`, `message` and `guidance` you can show a user.
 
-mj-ai doesn't retry; that's up to the caller (`@moustafa/mj-agent` does it for you). If you retry yourself, back off on 429 and 5xx, and never retry auth errors or errors where `isUsageLimitError(err)` is true.
+mj-ai doesn't retry; that's up to the caller (`@zahdourmoustafa/mj-agent` does it for you). If you retry yourself, back off on 429 and 5xx, and never retry auth errors or errors where `isUsageLimitError(err)` is true.
 
 ## Embeddings and reranking
 
 `embed()` and `rerank()` use the same providers as `stream()`.
 
 ```ts
-import { embed, rerank } from "@moustafa/mj-ai";
+import { embed, rerank } from "@zahdourmoustafa/mj-ai";
 
 const { embeddings } = await embed({
   provider: "openai",
@@ -221,7 +221,7 @@ Other providers don't offer these endpoints. Calling them throws `MJAIError` wit
 A registered provider can offer `embed` and `rerank` alongside `stream`. Your functions handle one request; mj-ai does the batching, checks, ordering and normalizing.
 
 ```ts
-import { providerRegistry, embed, type Provider, type ProviderEntry } from "@moustafa/mj-ai";
+import { providerRegistry, embed, type Provider, type ProviderEntry } from "@zahdourmoustafa/mj-ai";
 
 providerRegistry.register("my-search", {
   stream: () => {
@@ -249,7 +249,7 @@ await embed({ provider: "my-search" as Provider, model: "v1", input: ["hello"] }
 `registerPalsuProvider()` adds a fake `palsu` provider that replays responses you queue, so tests run offline and give the same result every time.
 
 ```ts
-import { registerPalsuProvider, palsuText, stream } from "@moustafa/mj-ai";
+import { registerPalsuProvider, palsuText, stream } from "@zahdourmoustafa/mj-ai";
 
 const palsu = registerPalsuProvider();
 palsu.appendResponses(palsuText("Hello!"));
@@ -264,10 +264,10 @@ palsu.unregister();
 
 | Package                                                                  | What it does                                                      |
 | ------------------------------------------------------------------------ | ----------------------------------------------------------------- |
-| **@moustafa/mj-ai**                                                     | One streaming API for every provider (this package)               |
-| [@moustafa/mj-agent](https://www.npmjs.com/package/@moustafa/mj-agent) | The agent loop: runs tools and feeds results back to the model    |
-| [@moustafa/mj-core](https://www.npmjs.com/package/@moustafa/mj-core)   | Model list, sign-in and stored credentials, local model discovery |
-| [@moustafa/mjcoder](https://www.npmjs.com/package/@moustafa/mjcoder)   | The MJ Coder coding agent: CLI, tools and sessions                |
+| **@zahdourmoustafa/mj-ai**                                                     | One streaming API for every provider (this package)               |
+| [@zahdourmoustafa/mj-agent](https://www.npmjs.com/package/@zahdourmoustafa/mj-agent) | The agent loop: runs tools and feeds results back to the model    |
+| [@zahdourmoustafa/mj-core](https://www.npmjs.com/package/@zahdourmoustafa/mj-core)   | Model list, sign-in and stored credentials, local model discovery |
+| [@zahdourmoustafa/mjcoder](https://www.npmjs.com/package/@zahdourmoustafa/mjcoder)   | The MJ Coder coding agent: CLI, tools and sessions                |
 
 Source, issues and the desktop app: [github.com/zahdourmoustafa/mjcoder](https://github.com/zahdourmoustafa/mjcoder).
 

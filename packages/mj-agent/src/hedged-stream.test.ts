@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { StreamEvent, StreamResponse } from "@moustafa/mj-ai";
+import type { StreamEvent, StreamResponse } from "@zahdourmoustafa/mj-ai";
 import {
   HEDGE_CACHE_WARM_MS,
   HEDGE_FIRST_EVENT_AFTER_MS,

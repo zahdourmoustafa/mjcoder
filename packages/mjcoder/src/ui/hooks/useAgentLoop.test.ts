@@ -2,8 +2,8 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { evaluateLoopBreak, ToolCallProgressTracker } from "../../core/loop-breaker.js";
 import { shouldRetainThinkingDelta, type AgentLoopOptions } from "./useAgentLoop.js";
-import type { Message } from "@moustafa/mj-ai";
-import type { TransformContextOptions } from "@moustafa/mj-agent";
+import type { Message } from "@zahdourmoustafa/mj-ai";
+import type { TransformContextOptions } from "@zahdourmoustafa/mj-agent";
 
 describe("useAgentLoop context transforms", () => {
   it("passes the per-turn tool-result budget to the agent loop", () => {

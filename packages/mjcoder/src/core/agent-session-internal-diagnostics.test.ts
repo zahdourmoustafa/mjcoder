@@ -2,16 +2,16 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { Message } from "@moustafa/mj-ai";
-import type * as MjAgentModule from "@moustafa/mj-agent";
+import type { Message } from "@zahdourmoustafa/mj-ai";
+import type * as MjAgentModule from "@zahdourmoustafa/mj-agent";
 import type * as McpModule from "./mcp/index.js";
 import { useFakeHome } from "../test-support/fake-home.js";
 import { resetInternalDiagnosticsCacheForTests } from "./internal-diagnostics.js";
 
 const agentLoopMock = vi.hoisted(() => vi.fn());
 
-vi.mock("@moustafa/mj-agent", async () => {
-  const actual = await vi.importActual<typeof MjAgentModule>("@moustafa/mj-agent");
+vi.mock("@zahdourmoustafa/mj-agent", async () => {
+  const actual = await vi.importActual<typeof MjAgentModule>("@zahdourmoustafa/mj-agent");
   return { ...actual, agentLoop: agentLoopMock };
 });
 

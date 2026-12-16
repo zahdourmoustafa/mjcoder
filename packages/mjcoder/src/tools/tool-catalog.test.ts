@@ -20,7 +20,7 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { resolveToolSchema } from "@moustafa/mj-ai";
+import { resolveToolSchema } from "@zahdourmoustafa/mj-ai";
 import { createTools } from "./index.js";
 import { BUILTIN_TOOL_NAMES } from "./prompt-hints.js";
 

@@ -1,5 +1,5 @@
-import { resolveFastModeModel } from "@moustafa/mj-ai";
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import { resolveFastModeModel } from "@zahdourmoustafa/mj-ai";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 
 export const ASYNC_ORCHESTRATION_MARKER = "\n\n## Async subagent orchestration\n";
 

@@ -3,7 +3,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { AgentTool, ToolContext } from "@moustafa/mj-agent";
+import type { AgentTool, ToolContext } from "@zahdourmoustafa/mj-agent";
 import { MCPClientManager, MCP_DEFAULT_IDLE_TIMEOUT_MS } from "./client.js";
 import { McpCatalogCache } from "./catalog-cache.js";
 import { SharedMcpPool } from "./shared-pool.js";

@@ -6,7 +6,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import crypto from "node:crypto";
-import { getAppPaths, withFileLock } from "@moustafa/mj-core";
+import { getAppPaths, withFileLock } from "@zahdourmoustafa/mj-core";
 import type { ProgressFile } from "./types.js";
 
 const HMAC_KEY = "mj-coder-progress-v1-9f2c4e7a1b8d3f6c";

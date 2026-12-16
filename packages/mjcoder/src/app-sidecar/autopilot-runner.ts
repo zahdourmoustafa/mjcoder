@@ -1,5 +1,5 @@
 import fs from "node:fs/promises";
-import type { Provider, MessageProvenance } from "@moustafa/mj-ai";
+import type { Provider, MessageProvenance } from "@zahdourmoustafa/mj-ai";
 import type { AgentSession } from "../core/agent-session.js";
 import type { RunClaim } from "../core/run-claim.js";
 import type { RunLifecycle } from "../core/run-lifecycle.js";

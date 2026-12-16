@@ -1,7 +1,7 @@
 import type http from "node:http";
 import { stat } from "node:fs/promises";
 import path from "node:path";
-import type { ToolResultContent } from "@moustafa/mj-ai";
+import type { ToolResultContent } from "@zahdourmoustafa/mj-ai";
 import { restoreAppErrorPayload } from "../app-error.js";
 import type { KenTurnPayload, AppMarkerPayload } from "../core/session-manager.js";
 import {

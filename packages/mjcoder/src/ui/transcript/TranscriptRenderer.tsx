@@ -1,5 +1,5 @@
 import React from "react";
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 import { UserMessage } from "../components/UserMessage.js";
 import { AssistantMessage } from "../components/AssistantMessage.js";
 import { IdealHookMessage } from "../components/IdealHookMessage.js";

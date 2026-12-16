@@ -1,4 +1,4 @@
-import type { ContentPart, Message, ToolResult } from "@moustafa/mj-ai";
+import type { ContentPart, Message, ToolResult } from "@zahdourmoustafa/mj-ai";
 import { compactHistoricalToolCallArgs } from "./compactor.js";
 import { estimateTokens } from "./token-estimator.js";
 

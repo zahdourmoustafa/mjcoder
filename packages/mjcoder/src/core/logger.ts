@@ -1,8 +1,8 @@
 // The file-writer logger core (open/log/rotate/close) now lives in
-// @moustafa/mj-core. This module keeps mjcoder's "mjcoder"-branded startup
+// @zahdourmoustafa/mj-core. This module keeps mjcoder's "mjcoder"-branded startup
 // line and the EventBus bridge (`attachToEventBus`), which needs the mj-agent
 // `EventBus` type and therefore must stay out of the UI-free core.
-import { openLog, log, registerLogCleanup } from "@moustafa/mj-core";
+import { openLog, log, registerLogCleanup } from "@zahdourmoustafa/mj-core";
 import { createHash } from "node:crypto";
 import type { EventBus } from "./event-bus.js";
 
@@ -15,7 +15,7 @@ export function describeUserInput(content: string): string {
   return `${content.length} chars sha256=${hash}`;
 }
 
-export { log, getSessionId, closeLogger } from "@moustafa/mj-core";
+export { log, getSessionId, closeLogger } from "@zahdourmoustafa/mj-core";
 
 type LogLevel = "INFO" | "ERROR" | "WARN";
 

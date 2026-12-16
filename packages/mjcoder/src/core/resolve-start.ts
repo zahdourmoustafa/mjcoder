@@ -1,4 +1,4 @@
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 import { getDefaultModel, getModel } from "./model-registry.js";
 
 /** A resolved startup provider + model for an AgentSession. */

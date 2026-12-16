@@ -1,4 +1,4 @@
-import type { ContentPart, TextContent, ToolCall } from "@moustafa/mj-ai";
+import type { ContentPart, TextContent, ToolCall } from "@zahdourmoustafa/mj-ai";
 
 /**
  * Primitives shared by every foreign-transcript parser (Claude Code, Codex,

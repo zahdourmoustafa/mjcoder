@@ -300,7 +300,7 @@ function pruneBrowserOnnxPayloads() {
 
 async function main() {
   if (!existsSync(sidecarEntry)) {
-    throw new Error(`sidecar entry missing: ${sidecarEntry} (build @moustafa/mjcoder first)`);
+    throw new Error(`sidecar entry missing: ${sidecarEntry} (build @zahdourmoustafa/mjcoder first)`);
   }
   if (!existsSync(bundledSkillsSource)) {
     throw new Error(`bundled skills missing: ${bundledSkillsSource}`);

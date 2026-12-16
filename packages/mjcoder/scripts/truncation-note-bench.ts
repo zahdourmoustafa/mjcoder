@@ -7,7 +7,7 @@
  * tool-result text the model receives, plus the note line itself. The random
  * overflow path is normalised to a fixed placeholder so runs are comparable.
  *
- *   HOME=$(mktemp -d) pnpm --filter @moustafa/mjcoder exec tsx scripts/truncation-note-bench.ts [--json out.json]
+ *   HOME=$(mktemp -d) pnpm --filter @zahdourmoustafa/mjcoder exec tsx scripts/truncation-note-bench.ts [--json out.json]
  *
  * No network, no API key. Deterministic (seeded PRNG).
  */

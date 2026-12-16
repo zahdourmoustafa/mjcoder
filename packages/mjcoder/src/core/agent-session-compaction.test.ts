@@ -2,10 +2,10 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { Message, Provider, Usage } from "@moustafa/mj-ai";
-import type { TransformContextOptions } from "@moustafa/mj-agent";
+import type { Message, Provider, Usage } from "@zahdourmoustafa/mj-ai";
+import type { TransformContextOptions } from "@zahdourmoustafa/mj-agent";
 import type * as CompactorModule from "./compaction/compactor.js";
-import type * as MjAgentModule from "@moustafa/mj-agent";
+import type * as MjAgentModule from "@zahdourmoustafa/mj-agent";
 import { MODELS } from "./model-registry.js";
 import { estimateConversationTokens } from "./compaction/token-estimator.js";
 import type * as McpModule from "./mcp/index.js";
@@ -24,8 +24,8 @@ vi.mock("./compaction/compactor.js", async () => {
   };
 });
 
-vi.mock("@moustafa/mj-agent", async () => {
-  const actual = await vi.importActual<typeof MjAgentModule>("@moustafa/mj-agent");
+vi.mock("@zahdourmoustafa/mj-agent", async () => {
+  const actual = await vi.importActual<typeof MjAgentModule>("@zahdourmoustafa/mj-agent");
   return {
     ...actual,
     agentLoop: agentLoopMock,

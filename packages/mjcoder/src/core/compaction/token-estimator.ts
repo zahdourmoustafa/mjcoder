@@ -1,4 +1,4 @@
-import type { Message, ContentPart, ToolResult, Usage } from "@moustafa/mj-ai";
+import type { Message, ContentPart, ToolResult, Usage } from "@zahdourmoustafa/mj-ai";
 
 /**
  * Model-family-specific chars-per-token ratios.

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import {
   classifyVerificationCommand,
   collectVerificationEvidence,
@@ -60,7 +60,7 @@ describe("classifyVerificationCommand", () => {
   it.each([
     "tsc --noEmit",
     "pnpm exec tsc --noEmit --pretty false",
-    "pnpm --filter @moustafa/mj-ai check",
+    "pnpm --filter @zahdourmoustafa/mj-ai check",
     "pnpm -w typecheck",
     "vitest run src/foo.test.ts",
     "pnpm vitest run src/foo.test.ts",

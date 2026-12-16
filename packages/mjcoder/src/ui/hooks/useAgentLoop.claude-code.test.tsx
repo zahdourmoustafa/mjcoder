@@ -1,16 +1,16 @@
 import React, { useEffect, useRef } from "react";
 import { render, Text } from "ink";
 import { describe, expect, it, vi } from "vitest";
-import type { Message } from "@moustafa/mj-ai";
-import type * as MjAgentModule from "@moustafa/mj-agent";
+import type { Message } from "@zahdourmoustafa/mj-ai";
+import type * as MjAgentModule from "@zahdourmoustafa/mj-agent";
 import type { ClaudeCodeLoopOptions } from "../../core/claude-code/loop.js";
 import { ScreenRecorder, makeRecordingStdout } from "../testing/screen-recorder.js";
 import { useAgentLoop, type UseAgentLoopReturn } from "./useAgentLoop.js";
 
 const agentLoopMock = vi.hoisted(() => vi.fn());
 const claudeCodeLoopMock = vi.hoisted(() => vi.fn());
-vi.mock("@moustafa/mj-agent", async () => {
-  const actual = await vi.importActual<typeof MjAgentModule>("@moustafa/mj-agent");
+vi.mock("@zahdourmoustafa/mj-agent", async () => {
+  const actual = await vi.importActual<typeof MjAgentModule>("@zahdourmoustafa/mj-agent");
   return { ...actual, agentLoop: agentLoopMock };
 });
 vi.mock("../../core/claude-code/loop.js", () => ({ claudeCodeLoop: claudeCodeLoopMock }));

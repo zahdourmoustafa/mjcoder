@@ -1,4 +1,4 @@
-import type { ToolExecuteResult } from "@moustafa/mj-agent";
+import type { ToolExecuteResult } from "@zahdourmoustafa/mj-agent";
 import { log } from "../logger.js";
 import { previewsForImageBlocks, shrinkToFit } from "../../utils/image.js";
 import { stripInvisibleUnicode } from "../../utils/text.js";

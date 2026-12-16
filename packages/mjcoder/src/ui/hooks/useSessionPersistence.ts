@@ -1,5 +1,5 @@
 import { useCallback, type MutableRefObject } from "react";
-import type { Message, Provider } from "@moustafa/mj-ai";
+import type { Message, Provider } from "@zahdourmoustafa/mj-ai";
 import {
   appendMessagesToSession as appendSessionMessages,
   createCompactedSessionCheckpoint,

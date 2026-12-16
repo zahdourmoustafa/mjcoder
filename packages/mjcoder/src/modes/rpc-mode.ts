@@ -1,7 +1,7 @@
 import readline from "node:readline";
-import type { Provider, ThinkingLevel } from "@moustafa/mj-ai";
+import type { Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
 import { AgentSession, PaidModelConfirmationError } from "../core/agent-session.js";
-import { isAbortError } from "@moustafa/mj-agent";
+import { isAbortError } from "@zahdourmoustafa/mj-agent";
 import { formatUserError } from "../utils/error-handler.js";
 import { closeLogger } from "../core/logger.js";
 

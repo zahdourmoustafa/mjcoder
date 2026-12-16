@@ -1,5 +1,5 @@
 import { spawn } from "node:child_process";
-import type { AppPaths, LocalEndpointProbe } from "@moustafa/mj-core";
+import type { AppPaths, LocalEndpointProbe } from "@zahdourmoustafa/mj-core";
 import { AuthStorage } from "../core/auth-storage.js";
 import {
   advancesPhase,

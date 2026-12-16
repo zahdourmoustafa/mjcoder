@@ -1,8 +1,8 @@
 import chalk from "chalk";
-import { log } from "@moustafa/mj-core";
+import { log } from "@zahdourmoustafa/mj-core";
 import stringWidth from "string-width";
 import wrapAnsi from "wrap-ansi";
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 import { getModel } from "../core/model-registry.js";
 import type { CompletedItem } from "./App.js";
 import { HOOK_TONE_COLOR, isPanelReplacedToolItem, type HookTone } from "./app-items.js";

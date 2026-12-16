@@ -67,15 +67,15 @@ MJ Coder is a desktop coding agent that gets more out of the AI subscription you
 
 Want the engine without the desktop app? Use the same packages in your own apps. Install just what you need.
 
-- [**@moustafa/mj-ai**](packages/mj-ai/README.md): Connect to AI providers and stream responses.
-- [**@moustafa/mj-agent**](packages/mj-agent/README.md): Build agents that use your tools and work through tasks.
-- [**@moustafa/mj-core**](packages/mj-core/README.md): Model selection, authentication, and local model discovery.
-- [**@moustafa/mjcoder**](packages/mjcoder/README.md): The coding agent, sessions, and tools behind the app and CLI.
+- [**@zahdourmoustafa/mj-ai**](packages/mj-ai/README.md): Connect to AI providers and stream responses.
+- [**@zahdourmoustafa/mj-agent**](packages/mj-agent/README.md): Build agents that use your tools and work through tasks.
+- [**@zahdourmoustafa/mj-core**](packages/mj-core/README.md): Model selection, authentication, and local model discovery.
+- [**@zahdourmoustafa/mjcoder**](packages/mjcoder/README.md): The coding agent, sessions, and tools behind the app and CLI.
 
 For your own agent, start here:
 
 ```bash
-npm install @moustafa/mj-ai @moustafa/mj-agent
+npm install @zahdourmoustafa/mj-ai @zahdourmoustafa/mj-agent
 ```
 
 The package links above cover setup and usage. Licensed under AGPL-3.0: you can build on it, and if you distribute your changes or run them as a network service, you share their source under the same license.

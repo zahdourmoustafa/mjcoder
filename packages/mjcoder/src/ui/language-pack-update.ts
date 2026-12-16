@@ -1,4 +1,4 @@
-import type { Message } from "@moustafa/mj-ai";
+import type { Message } from "@zahdourmoustafa/mj-ai";
 import { buildLanguageUpdateMessage } from "../core/env-delta.js";
 import type { LanguageId } from "../core/language-detector.js";
 

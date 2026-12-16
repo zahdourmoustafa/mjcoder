@@ -7,7 +7,7 @@ import {
   type AgentTool,
   type AgentTurnEndEvent,
   type ToolExecuteResult,
-} from "@moustafa/mj-agent";
+} from "@zahdourmoustafa/mj-agent";
 import {
   ProviderError,
   resolveToolSchema,
@@ -23,7 +23,7 @@ import {
   type ToolCall,
   type ToolResult,
   preconnectProvider,
-} from "@moustafa/mj-ai";
+} from "@zahdourmoustafa/mj-ai";
 import { EventBus } from "./event-bus.js";
 import { flagUntrustedToolResult } from "./injection-detect.js";
 import {
@@ -54,7 +54,7 @@ import { loadWorkspaceCustomCommands, type CustomCommand } from "./custom-comman
 import { expandPromptCommand } from "./prompt-command-expansion.js";
 import { SettingsManager } from "./settings-manager.js";
 import { AuthStorage } from "./auth-storage.js";
-import { apiKeyStorageKeys, claudeCodeConfigDir, dualAuthProvider } from "@moustafa/mj-core";
+import { apiKeyStorageKeys, claudeCodeConfigDir, dualAuthProvider } from "@zahdourmoustafa/mj-core";
 import {
   claudeCodeTranscriptExists,
   holdClaudeCodeTranscript,

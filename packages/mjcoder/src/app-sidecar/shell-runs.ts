@@ -1,7 +1,7 @@
 import { spawn as nodeSpawn, type ChildProcess, type SpawnOptions } from "node:child_process";
 import path from "node:path";
 import { StringDecoder } from "node:string_decoder";
-import { environmentSecrets, redactText } from "@moustafa/mj-ai";
+import { environmentSecrets, redactText } from "@zahdourmoustafa/mj-ai";
 import { resolveShell } from "../core/shell.js";
 import { killProcessTree } from "../utils/process.js";
 

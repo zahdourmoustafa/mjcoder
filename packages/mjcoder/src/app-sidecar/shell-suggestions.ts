@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
-import { withFileLock } from "@moustafa/mj-core";
+import { withFileLock } from "@zahdourmoustafa/mj-core";
 import { atomicWrite } from "../core/session-storage.js";
 import { projectModelKey } from "./app-settings.js";
 

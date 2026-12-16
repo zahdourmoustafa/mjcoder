@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { Box, Text } from "ink";
-import type { Provider } from "@moustafa/mj-ai";
+import type { Provider } from "@zahdourmoustafa/mj-ai";
 import { getModel, MODELS } from "../../core/model-registry.js";
 import { useTheme } from "../theme/theme.js";
 import { SlashStyledSelectList } from "./SlashStyledSelectList.js";

@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { CONTEXT_LIMITS, type ContextLimits } from "../core/context-limits.js";
 import { renderSkillLines, type BlockedSkill, type Skill } from "../core/skills.js";
 

@@ -1,8 +1,8 @@
-import type * as MjAi from "@moustafa/mj-ai";
+import type * as MjAi from "@zahdourmoustafa/mj-ai";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 const streamMock = vi.fn();
-vi.mock("@moustafa/mj-ai", async (importOriginal) => ({
+vi.mock("@zahdourmoustafa/mj-ai", async (importOriginal) => ({
   ...(await importOriginal<typeof MjAi>()),
   stream: (...args: unknown[]) => streamMock(...args),
 }));

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type MutableRefObject } from "react";
-import type { Message, Provider, ThinkingLevel } from "@moustafa/mj-ai";
-import type { AgentTool } from "@moustafa/mj-agent";
+import type { Message, Provider, ThinkingLevel } from "@zahdourmoustafa/mj-ai";
+import type { AgentTool } from "@zahdourmoustafa/mj-agent";
 import { buildSystemPrompt } from "../../system-prompt.js";
 import type { LanguageId } from "../../core/language-detector.js";
 import type { Skill } from "../../core/skills.js";

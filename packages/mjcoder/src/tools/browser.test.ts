@@ -5,7 +5,7 @@ import { existsSync } from "node:fs";
 import { mkdtemp, rm } from "node:fs/promises";
 import type { AddressInfo } from "node:net";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import type { StructuredToolResult, ToolContext } from "@moustafa/mj-agent";
+import type { StructuredToolResult, ToolContext } from "@zahdourmoustafa/mj-agent";
 import { BrowserManager, createBrowserTool } from "./browser.js";
 import { extractToolImagePaths } from "../core/session-history.js";
 

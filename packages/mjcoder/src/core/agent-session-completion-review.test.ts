@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
-import type { AgentEvent } from "@moustafa/mj-agent";
-import type { Message } from "@moustafa/mj-ai";
-import type * as MJAI from "@moustafa/mj-ai";
+import type { AgentEvent } from "@zahdourmoustafa/mj-agent";
+import type { Message } from "@zahdourmoustafa/mj-ai";
+import type * as MJAI from "@zahdourmoustafa/mj-ai";
 import { AgentSession } from "./agent-session.js";
 import type {
   CompletionReview,
@@ -10,7 +10,7 @@ import type {
 } from "./completion-review.js";
 
 const transport = vi.hoisted(() => vi.fn());
-vi.mock("@moustafa/mj-ai", async (original) => ({
+vi.mock("@zahdourmoustafa/mj-ai", async (original) => ({
   ...(await original<typeof MJAI>()),
   stream: transport,
 }));

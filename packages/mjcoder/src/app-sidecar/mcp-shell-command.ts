@@ -1,4 +1,4 @@
-import { environmentSecrets, redactText } from "@moustafa/mj-ai";
+import { environmentSecrets, redactText } from "@zahdourmoustafa/mj-ai";
 import type { McpServerChange } from "../core/agent-session.js";
 import { log } from "../core/logger.js";
 import {
