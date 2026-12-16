@@ -1,0 +1,72 @@
+{
+  "name": "@moustafa/mj-core",
+  "version": "6.1.0",
+  "type": "module",
+  "description": "Model registry, sign-in and stored credentials, and local model discovery for apps built on mj-ai. No UI, no agent loop.",
+  "author": "Moustafa",
+  "keywords": [
+    "llm",
+    "ai",
+    "model-registry",
+    "oauth",
+    "ollama",
+    "local-models"
+  ],
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moustafa/mj-framework.git",
+    "directory": "packages/mj-core"
+  },
+  "homepage": "https://github.com/moustafa/mj-framework/tree/main/packages/mj-core#readme",
+  "bugs": {
+    "url": "https://github.com/moustafa/mj-framework/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./models": {
+      "types": "./dist/model-registry.d.ts",
+      "import": "./dist/model-registry.js",
+      "require": "./dist/model-registry.cjs"
+    },
+    "./paths": {
+      "types": "./dist/paths.d.ts",
+      "import": "./dist/paths.js",
+      "require": "./dist/paths.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "NOTICE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@moustafa/mj-ai": "workspace:*"
+  },
+  "optionalDependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "ogg-opus-decoder": "^1.7.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
